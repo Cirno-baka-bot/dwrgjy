@@ -1,0 +1,22 @@
+{
+"listing_id": "string",
+"channel": "official|oppo",
+"status": "on_sale|public|sold|off_shelf",
+"price_list": 0,
+"price_deal": null,
+"listed_at": "ISO8601",
+"sold_at": null,
+"account": {
+"level": null,
+"skin_total": 0,
+"skin_S": 0,
+"skin_A": 0,
+"acc_total": 0,
+"pet_total": 0,
+"home_name":null
+},
+"items": [
+{"item_name": "xxx", "item_type": "outfit", "rarity": "S", "availability": "limited", "set_name":
+"yyy"}
+]
+}

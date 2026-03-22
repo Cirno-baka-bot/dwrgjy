@@ -1,0 +1,4963 @@
+{
+  "done_ids": [],
+  "failed_ids": [
+    "2321196",
+    "3226266",
+    "3335730",
+    "3521466",
+    "3534838",
+    "3668064",
+    "4651807",
+    "4820603",
+    "4958307",
+    "4981298",
+    "5046534",
+    "5046821",
+    "5126390",
+    "5126706",
+    "5129811",
+    "5129913"
+  ],
+  "cursor": 0,
+  "listings": [
+    {
+      "channel": "official",
+      "listing_id": "2321196",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 8,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-24 04:16:46",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装5']",
+      "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 10",
+      "desc_sumup_new": "奇珍时装5",
+      "top_icon_names": "镏金铜鹿 | 硫火 | 伊万 | 霰 | 水球救生",
+      "top_cloth_ids": "1919 | 6339 | 8413 | 9319 | 5935",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 2321196,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 8,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2024-09-04 02:34:37",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d17f75dd965f94ea644ef9c43e9dd576.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "镏金铜鹿"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2090ab1e96ee7cf8d926445bd722ec98.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "硫火"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/52cb48c33fa0f60e7053e12a04f9aaeb.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "伊万"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/ff07a5478441b1dfd9004f2c3398483b.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "霰"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e22bfd23a5c50e2a64e84f200a8ac11e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "水球救生"
+            }
+          ],
+          "extra_desc_sumup_short": "",
+          "desc_sumup_new": "奇珍时装5",
+          "basic_attrs": [
+            "奇珍时装5"
+          ],
+          "top_cloth_list": [
+            1919,
+            6339,
+            8413,
+            9319,
+            5935
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+          "nickname": "华德QPS鲍m",
+          "icon": "/game_res/ui/dm65ui/res/image/face/243bc96bf5f5d0fe0c4422c600bb24e8.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 105874,
+        "equip_onsale_version": 21,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/243bc96bf5f5d0fe0c4422c600bb24e8.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202408310203416-1-QWUTPVOJZJ6BGE",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2024-09-03 03:04",
+        "is_random_draw_period": false,
+        "eid": "202409030203413-1-AWNKIA5F5VYJJ9",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 9,
+        "format_equip_name": "华德QPS鲍m",
+        "selling_time": "2026-02-24 04:16:46",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "3226266",
+      "price": 10000.0,
+      "equip_level": 18,
+      "collect_num": 5,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 22:41:00",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装5']",
+      "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 10",
+      "desc_sumup_new": "奇珍时装5",
+      "top_icon_names": "暮剑 | 喜多川祐介 | 雷斯垂德探长 | 沙滩漂移 | 罗密欧 | 拉弗恩",
+      "top_cloth_ids": "7412 | 7909 | 9021 | 10215 | 10819 | 7930",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "18级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 3226266,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 5,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "18级",
+        "highlights": [
+          "全男稀世&奇珍时装"
+        ],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/e7b0eb509c3a08f5c6fe766e65d2f8ff.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "18级",
+          "highlights": [
+            "全男稀世&奇珍时装"
+          ],
+          "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e929b1783e47dc33dcfe49cf3fe6f992.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "暮剑"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/4bdac441497fc92419e62c8bbbe182c5.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "喜多川祐介"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/dd069c56906149cdaeadc934661fcd53.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "雷斯垂德探长"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5911905b1b071c1dd091f40291f7d613.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "沙滩漂移"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/66b88abe16a580099df2a7752fb95ce2.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "罗密欧"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/82207b9012ae8332834bd93ef7f54d5d.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 3,
+              "widget_name": "p_limit_sp",
+              "name": "拉弗恩"
+            }
+          ],
+          "extra_desc_sumup_short": "",
+          "desc_sumup_new": "奇珍时装5",
+          "basic_attrs": [
+            "奇珍时装5"
+          ],
+          "top_cloth_list": [
+            7412,
+            7909,
+            9021,
+            10215,
+            10819,
+            7930
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 10",
+          "nickname": "椒盐云腿月饼",
+          "icon": "/game_res/ui/dm65ui/res/image/face/e7b0eb509c3a08f5c6fe766e65d2f8ff.png"
+        },
+        "equip_level": 18,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 85726,
+        "equip_onsale_version": 5,
+        "activity_sn": "",
+        "diy_desc": "",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2025-03-17 15:31:26",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202503131503416-1-YNHSOEUZOV3UNM",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2025-03-16 16:01",
+        "is_random_draw_period": false,
+        "eid": "202503161503413-1-IFSX1JPF5MDCPV",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 7,
+        "format_equip_name": "椒盐云腿月饼",
+        "selling_time": "2026-03-09 22:41:00",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "3335730",
+      "price": 10000.0,
+      "equip_level": 16,
+      "collect_num": 7,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-24 17:21:49",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 10",
+      "nickname": "",
+      "diy_desc": "bduck，四千紫薯",
+      "basic_attrs": "['奇珍时装6']",
+      "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 10",
+      "desc_sumup_new": "奇珍时装6",
+      "top_icon_names": "菲丽丝 | 船影 | 黑鸦 | 墨卡托投影 | 纯白之盐 | 奶酪",
+      "top_cloth_ids": "10020 | 7324 | 12105 | 6029 | 7834 | 9610",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "16级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 3335730,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 7,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "16级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/5c61088d059a5e097dad8d897c1a50a0.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "16级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d547ea167167de3ad0cd31ed89eed740.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "菲丽丝"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2ee767e392df9894e9cd923d675a9ffc.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_path.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "船影"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d6acd74346964725b8e486bbc879d6d9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "黑鸦"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/636a461a5c3f7e1f4aa4871c5451d98b.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "墨卡托投影"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/348dd43f1b9bf45749d8592695564a21.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "纯白之盐"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/8fc6086730c68a3433d8f2cebb7bd771.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "奶酪"
+            }
+          ],
+          "extra_desc_sumup_short": "",
+          "desc_sumup_new": "奇珍时装6",
+          "basic_attrs": [
+            "奇珍时装6"
+          ],
+          "top_cloth_list": [
+            10020,
+            7324,
+            12105,
+            6029,
+            7834,
+            9610
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 10",
+          "nickname": "宇文W凝莲浩宇",
+          "icon": "/game_res/ui/dm65ui/res/image/face/5c61088d059a5e097dad8d897c1a50a0.png"
+        },
+        "equip_level": 16,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 152977,
+        "equip_onsale_version": 11,
+        "activity_sn": "",
+        "diy_desc": "bduck，四千紫薯",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2025-04-06 01:33:47",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202504020103416-1-GBZXWNYG9CRJF1",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2025-04-05 02:03",
+        "is_random_draw_period": false,
+        "eid": "202504050103413-1-6TDBRS2SIIGVJP",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 13,
+        "format_equip_name": "宇文W凝莲浩宇",
+        "selling_time": "2026-02-24 17:21:49",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "3521466",
+      "price": 10000.0,
+      "equip_level": 20,
+      "collect_num": 4,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-23 11:36:58",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 12",
+      "nickname": "",
+      "diy_desc": "1.3w紫薯",
+      "basic_attrs": "['奇珍时装5']",
+      "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 12",
+      "desc_sumup_new": "奇珍时装5",
+      "top_icon_names": "BISHOP-f1 | 辉锑矿 | 善恶的本性 | “伊始新篇” | “膨化” | 达莉娅",
+      "top_cloth_ids": "13108 | 13308 | 8428 | 11318 | 13905 | 9521",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "20级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 3521466,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 4,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "20级",
+        "highlights": [
+          "多碎片"
+        ],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 12",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "20级",
+          "highlights": [
+            "多碎片"
+          ],
+          "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 12",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/aee41f96d525c200637465dbfda67b10.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "BISHOP-f1"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/ac2208bf86642cf0b2bf87759266e9b6.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "辉锑矿"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5e6bf872fdfaae17bafd102a2b807308.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "善恶的本性"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3e3aadf741f11ebe7b65121cdc66d3e0.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_8.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "“伊始新篇”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/38b3dc04a74b45eeb3799d5cacdd57d5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“膨化”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/698f5fd997996cf99b19663cb80b109c.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 3,
+              "widget_name": "p_limit_sp",
+              "name": "达莉娅"
+            }
+          ],
+          "extra_desc_sumup_short": "",
+          "desc_sumup_new": "奇珍时装5",
+          "basic_attrs": [
+            "奇珍时装5"
+          ],
+          "top_cloth_list": [
+            13108,
+            13308,
+            8428,
+            11318,
+            13905,
+            9521
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 12",
+          "nickname": "鲁珀特YQ巴曼",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png"
+        },
+        "equip_level": 20,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 45884,
+        "equip_onsale_version": 11,
+        "activity_sn": "",
+        "diy_desc": "1.3w紫薯",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2025-05-04 22:07:49",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202504302203416-1-IDTQQVN6A5XXFY",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2025-05-03 22:37",
+        "is_random_draw_period": false,
+        "eid": "202505032203413-1-K8SQHXYKESXQXB",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 0,
+        "format_equip_name": "鲁珀特YQ巴曼",
+        "selling_time": "2026-02-23 11:36:58",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "3534838",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 00:38:41",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 10",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装7']",
+      "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 10",
+      "desc_sumup_new": "奇珍时装7",
+      "top_icon_names": "流离的月光 | 水球救生 | 潘塔龙 | 清洁翼 | “伊始新篇” | 熄灭的太阳",
+      "top_cloth_ids": "3638 | 5935 | 9424 | 10723 | 11318 | 11514",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 3534838,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2025-05-06 12:22:49",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c99cdf794233191ea014cb5eade680e1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "流离的月光"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e22bfd23a5c50e2a64e84f200a8ac11e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "水球救生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/bc0d64c132c1848c632f2507982ff043.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_path.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "潘塔龙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/01ffc1f5db634aca0b77680bc0745e87.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "清洁翼"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3e3aadf741f11ebe7b65121cdc66d3e0.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_8.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "“伊始新篇”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6e6240bacb5915a6e197b2cfa6d1a0f4.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "熄灭的太阳"
+            }
+          ],
+          "extra_desc_sumup_short": "",
+          "desc_sumup_new": "奇珍时装7",
+          "basic_attrs": [
+            "奇珍时装7"
+          ],
+          "top_cloth_list": [
+            3638,
+            5935,
+            9424,
+            10723,
+            11318,
+            11514
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 10",
+          "nickname": "瓦尔HY佩弗",
+          "icon": "/game_res/ui/dm65ui/res/image/face/e7b0eb509c3a08f5c6fe766e65d2f8ff.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 92787,
+        "equip_onsale_version": 10,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/e7b0eb509c3a08f5c6fe766e65d2f8ff.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202505021203416-1-IVF1HW7XDDJOAH",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2025-05-05 12:52",
+        "is_random_draw_period": false,
+        "eid": "202505051203413-1-D2JQEFSROW1XDH",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 8,
+        "format_equip_name": "瓦尔HY佩弗",
+        "selling_time": "2026-03-10 00:38:41",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "4651807",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 2,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 11:24:38",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 13",
+      "nickname": "",
+      "diy_desc": "ob情号",
+      "basic_attrs": "['奇珍时装5']",
+      "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 13",
+      "desc_sumup_new": "奇珍时装5",
+      "top_icon_names": "陶梦嫣 | 阿瓦尔的战车 | 灵蛇 | 流离的月光 | 茶歇小姐 | 克洛维斯",
+      "top_cloth_ids": "12118 | 5934 | 11513 | 3638 | 14206 | 10423",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4651807,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 2,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 13",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 5 角色数 13",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0bdb9b5bcc3288c25f1d5bf2f2c5a0c.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_zhi.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "陶梦嫣"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a14b2a00a5f8b4273f260cb8ddc0084b.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "阿瓦尔的战车"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5967daa9748ea6f440e7bc6293fbcb6d.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "灵蛇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c99cdf794233191ea014cb5eade680e1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "流离的月光"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6e7f1f2b6f4e6284a200a0cf8df95a7d.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "茶歇小姐"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/06bc8716a78ddbe11fb6ccec1d4243dd.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 3,
+              "widget_name": "p_limit_sp",
+              "name": "克洛维斯"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "奇珍时装5",
+          "basic_attrs": [
+            "奇珍时装5"
+          ],
+          "top_cloth_list": [
+            12118,
+            5934,
+            11513,
+            3638,
+            14206,
+            10423
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 5 角色数 13",
+          "nickname": "周杰伦272",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 131544,
+        "equip_onsale_version": 8,
+        "activity_sn": "",
+        "diy_desc": "ob情号",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2025-11-26 13:36:52",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202511221303416-1-HSTSQWZ7TR5DMM",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2025-11-25 14:06",
+        "is_random_draw_period": false,
+        "eid": "202511251303413-1-QZAWPRWRZXUET8",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 10,
+        "format_equip_name": "周杰伦272",
+        "selling_time": "2026-03-10 11:24:38",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "4820603",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 1,
+      "selling_time": "2026-02-23 20:31:29",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装7']",
+      "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 14",
+      "desc_sumup_new": "奇珍时装7",
+      "top_icon_names": "永生花 | 慵懒的兔先生 | 梅爱丽 | 聚光灯下 | “伊始新篇” | 熄灭的太阳",
+      "top_cloth_ids": "1443 | 5912 | 3247 | 6030 | 11318 | 11514",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4820603,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-01-05 22:54:26",
+        "server_name": "全服大区",
+        "platform_type": 1,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 14",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/4db729795c6f6b64e699d616e6905fbe.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "永生花"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/1dd956465c9504665e791cb3e257fb9e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "慵懒的兔先生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c355b9b5b0b09dd4d05e7ec413f36db6.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "梅爱丽"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7cc8db9f24d3530a4b3e22e6b37e0e50.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "聚光灯下"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3e3aadf741f11ebe7b65121cdc66d3e0.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_8.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "“伊始新篇”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6e6240bacb5915a6e197b2cfa6d1a0f4.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "熄灭的太阳"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "奇珍时装7",
+          "basic_attrs": [
+            "奇珍时装7"
+          ],
+          "top_cloth_list": [
+            1443,
+            5912,
+            3247,
+            6030,
+            11318,
+            11514
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+          "nickname": "趁月色轻轻",
+          "icon": "/game_res/ui/dm65ui/res/image/face/ef96d2ed8e63c4c4d08ad124cbfd3c3e.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 77957,
+        "equip_onsale_version": 4,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/ef96d2ed8e63c4c4d08ad124cbfd3c3e.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202601012203416-1-7JIOOER3QEPOCN",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-01-04 23:24",
+        "is_random_draw_period": false,
+        "eid": "202601042203413-1-RPHU9DYB3VQTM2",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 6,
+        "format_equip_name": "趁月色轻轻",
+        "selling_time": "2026-02-23 20:31:29",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "4958307",
+      "price": 10000.0,
+      "equip_level": 18,
+      "collect_num": 2,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-23 13:51:02",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+      "nickname": "",
+      "diy_desc": "有折柳，祭祀万圣节紫挂",
+      "basic_attrs": "['奇珍时装9']",
+      "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 10",
+      "desc_sumup_new": "奇珍时装9",
+      "top_icon_names": "硫火 | 波塞冬 | 狰 | 蚕食者 | 灵蛇 | 蓝釉先生",
+      "top_cloth_ids": "6339 | 6402 | 8617 | 11509 | 11513 | 9323",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "18级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4958307,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 2,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "18级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "18级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2090ab1e96ee7cf8d926445bd722ec98.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "硫火"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0081fab785d2cdbc54ed89ebd2a2c4f.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "波塞冬"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/68218944678dac9ea69ec30b07a8901e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "狰"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6c3995bb1a75f506a05474ec710ce111.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "蚕食者"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5967daa9748ea6f440e7bc6293fbcb6d.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "灵蛇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d30dd686e07850774b3bb57a460843a5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "蓝釉先生"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "奇珍时装9",
+          "basic_attrs": [
+            "奇珍时装9"
+          ],
+          "top_cloth_list": [
+            6339,
+            6402,
+            8617,
+            11509,
+            11513,
+            9323
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+          "nickname": "麦尔肯JN菲因",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png"
+        },
+        "equip_level": 18,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 53928,
+        "equip_onsale_version": 2,
+        "activity_sn": "",
+        "diy_desc": "有折柳，祭祀万圣节紫挂",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-02-08 00:31:03",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202602040003416-1-HA7YQF6MVZCKYU",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-07 01:01",
+        "is_random_draw_period": false,
+        "eid": "202602070003413-1-EGUULTXYFOKZIO",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 1,
+        "format_equip_name": "麦尔肯JN菲因",
+        "selling_time": "2026-02-23 13:51:02",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "4981298",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 16:42:53",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 4 角色数 10",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装4']",
+      "desc_sumup": "稀世时装 1 奇珍时装 4 角色数 10",
+      "desc_sumup_new": "稀世时装1 奇珍时装4",
+      "top_icon_names": "缚愿 | 温暖的平安夜 | 秘密大厨 | 无归的昨日 | 隐于夜色中",
+      "top_cloth_ids": "10027 | 10419 | 9327 | 11324 | 14308",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4981298,
+        "reco_request_id": "1774189296239VDMxo",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-02-12 17:03:13",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189298113-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 4 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 4 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f8c1c42595b49f694586a66d6ed11ff4.png",
+              "out_icon": "",
+              "quality": 5,
+              "widget_name": "",
+              "name": "缚愿"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/945f7aa14a1e15ed03368e9f890cfc80.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "温暖的平安夜"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3c766b2bc1e87a4ddb665f9b081c5c48.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_publicbnf.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "秘密大厨"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3496f625418112c9ce7374f15dab2e48.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "无归的昨日"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/1369604817ba549ab04b6b21f0bcf4e4.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "隐于夜色中"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "稀世时装1 奇珍时装4",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装4"
+          ],
+          "top_cloth_list": [
+            10027,
+            10419,
+            9327,
+            11324,
+            14308
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 4 角色数 10",
+          "nickname": "英格兰UAD潘",
+          "icon": "/game_res/ui/dm65ui/res/image/face/8893b782ac97f1dfcf22573257c2d114.png"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "expire_remain_seconds": 66076,
+        "equip_onsale_version": 2,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/8893b782ac97f1dfcf22573257c2d114.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202602081703416-1-EMGRFOJS1TDEOV",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-11 17:33",
+        "is_random_draw_period": false,
+        "eid": "202602111703413-1-BTGTJROPN2ABPO",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 4,
+        "format_equip_name": "英格兰UAD潘",
+        "selling_time": "2026-03-09 16:42:53",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5046534",
+      "price": 10000.0,
+      "equip_level": 18,
+      "collect_num": 1,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-22 15:00:14",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 13",
+      "nickname": "",
+      "diy_desc": "可以还价，20以内",
+      "basic_attrs": "['奇珍时装10']",
+      "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 13",
+      "desc_sumup_new": "奇珍时装10",
+      "top_icon_names": "领头羊 | “守财奴” | 祝祷 | 蚕食者 | 校对人 | 秘密大厨",
+      "top_cloth_ids": "1613 | 8012 | 8323 | 11509 | 9129 | 9327",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "18级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5046534,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "18级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "icon": "/game_res/ui/dm65ui/res/image/face/f1ee6fd680ba0bb86cb9280cea94fbff.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 13",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "18级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 13",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5ecc1ba3a064f9094a30ffd0f04e8e36.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "领头羊"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0dc6ff97b45a74495d82250b5e4d916.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“守财奴”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/1a6187e4003dacab68417f457b3a65f9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "祝祷"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6c3995bb1a75f506a05474ec710ce111.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "蚕食者"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5ff84c49e306e21713d7c9a3413ca425.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "校对人"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3c766b2bc1e87a4ddb665f9b081c5c48.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_publicbnf.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "秘密大厨"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "奇珍时装10",
+          "basic_attrs": [
+            "奇珍时装10"
+          ],
+          "top_cloth_list": [
+            1613,
+            8012,
+            8323,
+            11509,
+            9129,
+            9327
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 13",
+          "nickname": "肥肥爱睡觉觉",
+          "icon": "/game_res/ui/dm65ui/res/image/face/f1ee6fd680ba0bb86cb9280cea94fbff.png"
+        },
+        "equip_level": 18,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 58082,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "可以还价，20以内",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-02-23 15:00:15",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202602191403416-1-MALGJQMJFKIFYT",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-22 15:30",
+        "is_random_draw_period": false,
+        "eid": "202602221503413-1-R7WTQGOICTDZTL",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 2,
+        "format_equip_name": "肥肥爱睡觉觉",
+        "selling_time": "2026-02-22 15:00:14",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5046821",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 1,
+      "selling_time": "2026-02-22 15:48:28",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 5 角色数 12",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装5']",
+      "desc_sumup": "稀世时装 1 奇珍时装 5 角色数 12",
+      "desc_sumup_new": "稀世时装1 奇珍时装5",
+      "top_icon_names": "片刻闲暇 | 致命温柔 | 流离的月光 | “裁缝夫人” | 警戒哨台 | 伊布",
+      "top_cloth_ids": "710 | 7211 | 3638 | 8122 | 12311 | 12415",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5046821,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-02-23 15:48:28",
+        "server_name": "全服大区",
+        "platform_type": 1,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 5 角色数 12",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 5 角色数 12",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/640b017378ea91ba15c3b33c05f2ba5a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit.png",
+              "quality": 5,
+              "widget_name": "ico_limit",
+              "name": "片刻闲暇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7c7ea303e277d5ec8e7af596b92a3800.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "致命温柔"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c99cdf794233191ea014cb5eade680e1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "流离的月光"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/aa3cf58acf1b1b5a21d624d25ee7cf17.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_path.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "“裁缝夫人”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/9d624a5ced327f310810f19e28d504c1.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_8.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "警戒哨台"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/76a2ec2d8bddf7ad5cdd2f2f457c2d37.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "伊布"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品5",
+          "desc_sumup_new": "稀世时装1 奇珍时装5",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装5"
+          ],
+          "top_cloth_list": [
+            710,
+            7211,
+            3638,
+            8122,
+            12311,
+            12415
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 5 角色数 12",
+          "nickname": "宛叾",
+          "icon": "/game_res/ui/dm65ui/res/image/face/a48d2ca4a4031415babc1ab8136de00a.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 60974,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/a48d2ca4a4031415babc1ab8136de00a.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202602191503416-1-SPSWYXYZ2IYR5C",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-22 16:18",
+        "is_random_draw_period": false,
+        "eid": "202602221503413-1-I2IF8NUKUHUAJ1",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 3,
+        "format_equip_name": "宛叾",
+        "selling_time": "2026-02-22 15:48:28",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5126390",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-08 16:26:02",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 11",
+      "nickname": "",
+      "diy_desc": "1张紫卡",
+      "basic_attrs": "['奇珍时装7']",
+      "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 11",
+      "desc_sumup_new": "奇珍时装7",
+      "top_icon_names": "万能钥匙 | 波塞冬 | 黑鸦 | 赞因 | 梅爱丽 | 掌中篆记",
+      "top_cloth_ids": "3245 | 6402 | 12105 | 2333 | 3247 | 10424",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5126390,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 11",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 11",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5bf052336288896307cda8479aff68e5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "万能钥匙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0081fab785d2cdbc54ed89ebd2a2c4f.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "波塞冬"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d6acd74346964725b8e486bbc879d6d9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "黑鸦"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7ccd42f253a9a22dc497881d3bc4da4b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_fll.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "赞因"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c355b9b5b0b09dd4d05e7ec413f36db6.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "梅爱丽"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/b78eca1ab8eb07ce6afa9a5bb5b9494a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_gugong.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "掌中篆记"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "奇珍时装7",
+          "basic_attrs": [
+            "奇珍时装7"
+          ],
+          "top_cloth_list": [
+            3245,
+            6402,
+            12105,
+            2333,
+            3247,
+            10424
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 11",
+          "nickname": "松白白吃饭",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 63228,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "1张紫卡",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-09 16:26:02",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603051603416-1-32SQDU9YTOLYRI",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-08 16:56",
+        "is_random_draw_period": false,
+        "eid": "202603081603413-1-YR00ZHBOKVRBSI",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 4,
+        "format_equip_name": "松白白吃饭",
+        "selling_time": "2026-03-08 16:26:02",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5126706",
+      "price": 10000.0,
+      "equip_level": 16,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-08 17:51:47",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 11",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装6']",
+      "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 11",
+      "desc_sumup_new": "奇珍时装6",
+      "top_icon_names": "百万人鱼 | 永生花 | 梅爱丽 | 衣帽架先生 | 噬恶之渊 | 掌中篆记",
+      "top_cloth_ids": "10912 | 1443 | 3247 | 6423 | 8327 | 10424",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "16级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5126706,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-09 17:51:47",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "16级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 11",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "16级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 11",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e2a2fd6419cbe1392af1b7e7541db803.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "百万人鱼"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/4db729795c6f6b64e699d616e6905fbe.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "永生花"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c355b9b5b0b09dd4d05e7ec413f36db6.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "梅爱丽"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/11dc0233955bb4fc3f3989c956676240.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "衣帽架先生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/da847110debda1544aaf279574fdd301.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "噬恶之渊"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/b78eca1ab8eb07ce6afa9a5bb5b9494a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_gugong.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "掌中篆记"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "奇珍时装6",
+          "basic_attrs": [
+            "奇珍时装6"
+          ],
+          "top_cloth_list": [
+            10912,
+            1443,
+            3247,
+            6423,
+            8327,
+            10424
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 11",
+          "nickname": "秋潭可渡听松雪",
+          "icon": "/game_res/ui/dm65ui/res/image/face/adc6b8eae06eed6f0a7b4f151137d5a0.png"
+        },
+        "equip_level": 16,
+        "platform_desc": "",
+        "expire_remain_seconds": 68373,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/adc6b8eae06eed6f0a7b4f151137d5a0.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603051703416-1-Q5R3QYV1HXVD8Z",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-08 18:21",
+        "is_random_draw_period": false,
+        "eid": "202603081703413-1-OL1OTRXZTNQMI9",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 5,
+        "format_equip_name": "秋潭可渡听松雪",
+        "selling_time": "2026-03-08 17:51:47",
+        "game_channel": "netease"
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5129704",
+      "price": 10000.0,
+      "equip_level": 18,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 11:36:28",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 11",
+      "nickname": "",
+      "diy_desc": "2张紫卡",
+      "basic_attrs": "['奇珍时装10']",
+      "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 11",
+      "desc_sumup_new": "奇珍时装10",
+      "top_icon_names": "动物女巫 | BISHOP-f1 | 赞因 | 衣帽架先生 | 雷斯垂德探长 | 华生医生",
+      "top_cloth_ids": "10115 | 13108 | 2333 | 6423 | 9021 | 9425",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "18级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5129704,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "18级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/e70e0248fdeca2879b2f66428765a945.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 11",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "18级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 11",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/058ce766509c15aae5f7b544abb96928.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "动物女巫"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/aee41f96d525c200637465dbfda67b10.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "BISHOP-f1"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7ccd42f253a9a22dc497881d3bc4da4b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_fll.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "赞因"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/11dc0233955bb4fc3f3989c956676240.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "衣帽架先生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/dd069c56906149cdaeadc934661fcd53.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "雷斯垂德探长"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/1d87f99cd6359210a53df125210487ac.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "华生医生"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "奇珍时装10",
+          "basic_attrs": [
+            "奇珍时装10"
+          ],
+          "top_cloth_list": [
+            10115,
+            13108,
+            2333,
+            6423,
+            9021,
+            9425
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 11",
+          "nickname": "雾都226",
+          "icon": "/game_res/ui/dm65ui/res/image/face/e70e0248fdeca2879b2f66428765a945.png"
+        },
+        "equip_level": 18,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 132255,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "2张紫卡",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-10 11:36:29",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603061103416-1-IY0I5JNYVAVTPP",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-09 12:06",
+        "is_random_draw_period": false,
+        "eid": "202603091103413-1-8M9KJRCUSDWWKQ",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 14,
+        "format_equip_name": "雾都226",
+        "selling_time": "2026-03-09 11:36:28",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5129811",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 12:07:50",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 12",
+      "nickname": "",
+      "diy_desc": "紫皮解锁卡×1",
+      "basic_attrs": "['奇珍时装10']",
+      "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 12",
+      "desc_sumup_new": "奇珍时装10",
+      "top_icon_names": "吉尔达 | 怀古 | 万能钥匙 | 赞因 | 梅爱丽 | 衣帽架先生",
+      "top_cloth_ids": "6225 | 3213 | 3245 | 2333 | 3247 | 6423",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5129811,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/e70e0248fdeca2879b2f66428765a945.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 12",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 10 角色数 12",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6dfac6610badcde13f359253e6303823.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_mhd_1.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "吉尔达"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/513b9c4f606baee1c870137660c33635.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "怀古"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5bf052336288896307cda8479aff68e5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "万能钥匙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7ccd42f253a9a22dc497881d3bc4da4b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_fll.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "赞因"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c355b9b5b0b09dd4d05e7ec413f36db6.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "梅爱丽"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/11dc0233955bb4fc3f3989c956676240.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "衣帽架先生"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "奇珍时装10",
+          "basic_attrs": [
+            "奇珍时装10"
+          ],
+          "top_cloth_list": [
+            6225,
+            3213,
+            3245,
+            2333,
+            3247,
+            6423
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 10 角色数 12",
+          "nickname": "昊不容易呀",
+          "icon": "/game_res/ui/dm65ui/res/image/face/e70e0248fdeca2879b2f66428765a945.png"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 134136,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "紫皮解锁卡×1",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-10 12:07:50",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603061203416-1-KBVJAZNAFSGVVZ",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-09 12:37",
+        "is_random_draw_period": false,
+        "eid": "202603091203413-1-XC3E5JW3RTKAHK",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 11,
+        "format_equip_name": "昊不容易呀",
+        "selling_time": "2026-03-09 12:07:50",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "official",
+      "listing_id": "5129913",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 12:34:15",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+      "nickname": "",
+      "diy_desc": "9紫2金挂，有医生年限金挂折柳，小资源",
+      "basic_attrs": "['奇珍时装9']",
+      "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 10",
+      "desc_sumup_new": "奇珍时装9",
+      "top_icon_names": "噩之牙 | 流离的月光 | 桃面书生 | 银骑士 | 澄明的理性 | 熄灭的太阳",
+      "top_cloth_ids": "8317 | 3638 | 6625 | 11019 | 11411 | 11514",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5129913,
+        "reco_request_id": "1774191133481qu07k",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 10",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5fc06958b95dcf3a84eea7b7fda6d0c8.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "噩之牙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c99cdf794233191ea014cb5eade680e1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "流离的月光"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/291f6e58e519a552ea1cd3eab4bef065.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "桃面书生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f579cbdb6eca4ec5fa69ed2bbde290b9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "银骑士"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/09a4f3e3fed49c81742ab0c7313dbc4b.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "澄明的理性"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6e6240bacb5915a6e197b2cfa6d1a0f4.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "熄灭的太阳"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品3",
+          "desc_sumup_new": "奇珍时装9",
+          "basic_attrs": [
+            "奇珍时装9"
+          ],
+          "top_cloth_list": [
+            8317,
+            3638,
+            6625,
+            11019,
+            11411,
+            11514
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 10",
+          "nickname": "范IK伯蒂",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/a8a8967c843206c260f4971a7a7ebd57.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 135721,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "9紫2金挂，有医生年限金挂折柳，小资源",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774191135099-63e5a1ea\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-10 12:34:15",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603061203416-1-SJ535I8WROIAEL",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-09 13:04",
+        "is_random_draw_period": false,
+        "eid": "202603091203413-1-TPTMRYFDBRFCR1",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 12,
+        "format_equip_name": "范IK伯蒂",
+        "selling_time": "2026-03-09 12:34:15",
+        "game_channel": "netease",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "3668064",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 4,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-25 15:10:54",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+      "nickname": "",
+      "diy_desc": "百胜屠夫号可以用来带人",
+      "basic_attrs": "['奇珍时装7']",
+      "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 14",
+      "desc_sumup_new": "奇珍时装7",
+      "top_icon_names": "芳泽霞 | 彼岸 | “琥珀” | 安宁 | 十字路口的美少年 | 聚光灯下",
+      "top_cloth_ids": "13507 | 6324 | 7432 | 7427 | 6606 | 6030",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 3668064,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 4,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/cf149d226dcdacb1dff95e17cbc139d4.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 7 角色数 14",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/fdc7342efaf4cefebf81d829967c1f2b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "芳泽霞"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a3d16b8967d54abea4a6df93f9cc72c9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "彼岸"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6b49d2da1ed4e0922f1937dade09d783.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“琥珀”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/894303c14d5dac4f3b68fe5689460b6e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "安宁"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/9e2fa2783d2ff8aa4cb7b3325b19006c.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_itou_junji.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "十字路口的美少年"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7cc8db9f24d3530a4b3e22e6b37e0e50.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "聚光灯下"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1 随从1",
+          "desc_sumup_new": "奇珍时装7",
+          "basic_attrs": [
+            "奇珍时装7"
+          ],
+          "top_cloth_list": [
+            13507,
+            6324,
+            7432,
+            7427,
+            6606,
+            6030
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 7 角色数 14",
+          "nickname": "花海是我粉丝",
+          "icon": "/game_res/ui/dm65ui/res/image/face/cf149d226dcdacb1dff95e17cbc139d4.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 232918,
+        "equip_onsale_version": 8,
+        "activity_sn": "",
+        "diy_desc": "百胜屠夫号可以用来带人",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2025-05-26 13:15:48",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202505221303416-1-4YNAQU6PENP8VB",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2025-05-25 13:45",
+        "is_random_draw_period": false,
+        "eid": "202505251303413-1-5QPPXIFJT8LSIS",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 10,
+        "format_equip_name": "花海是我粉丝",
+        "selling_time": "2026-02-25 15:10:54",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "4779995",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 4,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-24 02:44:07",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 18",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装6']",
+      "desc_sumup": "稀世时装 1 奇珍时装 6 角色数 18",
+      "desc_sumup_new": "稀世时装1 奇珍时装6",
+      "top_icon_names": "福尔摩斯 | 蛋小黄的好朋友 | 纯白之盐 | 黑玫瑰 | 灵蛇 | 阿乌拉",
+      "top_cloth_ids": "11319 | 320 | 7834 | 9108 | 11513 | 6850",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4779995,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 4,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2025-12-27 12:55:18",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 18",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 6 角色数 18",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/93bacd4933de7239e6c555abbba65aed.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_kenandaoer.png",
+              "quality": 5,
+              "widget_name": "p_limit_sp",
+              "name": "福尔摩斯"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/77a9579b964db060856a0de403212f72.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_danzai.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "蛋小黄的好朋友"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/348dd43f1b9bf45749d8592695564a21.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "纯白之盐"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a96846b95f0fb281caa40bfa9deee69f.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "黑玫瑰"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5967daa9748ea6f440e7bc6293fbcb6d.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "灵蛇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/20400cf2bcd91a081dbe6d2cf2bcd200.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_fll.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "阿乌拉"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "稀世时装1 奇珍时装6",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装6"
+          ],
+          "top_cloth_list": [
+            11319,
+            320,
+            7834,
+            9108,
+            11513,
+            6850
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 18",
+          "nickname": "你说这河粒吗",
+          "icon": "/game_res/ui/dm65ui/res/image/face/03197b1edeb4e21157b16dbe48357744.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 101710,
+        "equip_onsale_version": 4,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/03197b1edeb4e21157b16dbe48357744.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202512231203416-1-XAFTEYTAM3MYVW",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2025-12-26 13:25",
+        "is_random_draw_period": false,
+        "eid": "202512261203413-1-6FZYTQMTSGXYD6",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 5,
+        "format_equip_name": "你说这河粒吗",
+        "selling_time": "2026-02-24 02:44:07",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "4860624",
+      "price": 10000.0,
+      "equip_level": 19,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 14:56:41",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 13 角色数 18",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装13']",
+      "desc_sumup": "稀世时装 1 奇珍时装 13 角色数 18",
+      "desc_sumup_new": "稀世时装1 奇珍时装13",
+      "top_icon_names": "片刻闲暇 | 奥村春 | 蛋小黄的好朋友 | 克拉拉 | 桃乐丝 | 兰斯洛特",
+      "top_cloth_ids": "710 | 1722 | 320 | 10122 | 11109 | 1514",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "19级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4860624,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-01-16 14:15:19",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "19级",
+        "highlights": [
+          "多碎片"
+        ],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 13 角色数 18",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "19级",
+          "highlights": [
+            "多碎片"
+          ],
+          "desc_sumup": "稀世时装 1 奇珍时装 13 角色数 18",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/640b017378ea91ba15c3b33c05f2ba5a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit.png",
+              "quality": 5,
+              "widget_name": "ico_limit",
+              "name": "片刻闲暇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f43ceea88ef85b05d73be1c784056347.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "奥村春"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/77a9579b964db060856a0de403212f72.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_danzai.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "蛋小黄的好朋友"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2c4e41a0c99722fd2b93384680c75f3d.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "克拉拉"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/25f02abb0932af1c7c2f4b14179c6e5e.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "桃乐丝"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/8f27d5ed4dab84070a07ec7deff7eedc.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "兰斯洛特"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品6 随从1",
+          "desc_sumup_new": "稀世时装1 奇珍时装13",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装13"
+          ],
+          "top_cloth_list": [
+            710,
+            1722,
+            320,
+            10122,
+            11109,
+            1514
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 13 角色数 18",
+          "nickname": "小岛眼泪化刃",
+          "icon": "/game_res/ui/dm65ui/res/image/face/29b2e73ed349972e588df002dbabe8f0.png"
+        },
+        "equip_level": 19,
+        "platform_desc": "",
+        "expire_remain_seconds": 59264,
+        "equip_onsale_version": 2,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/29b2e73ed349972e588df002dbabe8f0.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202601121403416-1-X2JEDBRUCC1BCC",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-01-15 14:45",
+        "is_random_draw_period": false,
+        "eid": "202601151403413-1-XTE4NE4ZHNWOUL",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 2,
+        "format_equip_name": "小岛眼泪化刃",
+        "selling_time": "2026-03-09 14:56:41",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "4882733",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 19:03:20",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 14 角色数 16",
+      "nickname": "",
+      "diy_desc": "紫薯多",
+      "basic_attrs": "['奇珍时装14']",
+      "desc_sumup": "稀世时装 0 奇珍时装 14 角色数 16",
+      "desc_sumup_new": "奇珍时装14",
+      "top_icon_names": "水球救生 | 慵懒的兔先生 | 阿瓦尔的战车 | “无用功”G | 迫降专家 | 肖驰",
+      "top_cloth_ids": "5935 | 5912 | 5934 | 10617 | 10613 | 11322",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4882733,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [
+          "全男稀世&奇珍时装",
+          "多碎片"
+        ],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/53cb9a06181f8f870377745f7a1dbc46.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 14 角色数 16",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [
+            "全男稀世&奇珍时装",
+            "多碎片"
+          ],
+          "desc_sumup": "稀世时装 0 奇珍时装 14 角色数 16",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e22bfd23a5c50e2a64e84f200a8ac11e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "水球救生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/1dd956465c9504665e791cb3e257fb9e.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "慵懒的兔先生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a14b2a00a5f8b4273f260cb8ddc0084b.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "阿瓦尔的战车"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/22a42afba133fa82265b2738441e4961.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“无用功”G"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7e38556eae9497138ad6cf80eb09d612.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_6.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "迫降专家"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f9557c0dd134ae8c0b9c51f12603e649.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_zhi.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "肖驰"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品9",
+          "desc_sumup_new": "奇珍时装14",
+          "basic_attrs": [
+            "奇珍时装14"
+          ],
+          "top_cloth_list": [
+            5935,
+            5912,
+            5934,
+            10617,
+            10613,
+            11322
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 14 角色数 16",
+          "nickname": "怡寒ovo",
+          "icon": "/game_res/ui/dm65ui/res/image/face/53cb9a06181f8f870377745f7a1dbc46.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 160463,
+        "equip_onsale_version": 2,
+        "activity_sn": "",
+        "diy_desc": "紫薯多",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-01-21 19:46:10",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202601171903416-1-1AHXFM1YNOHY3D",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-01-20 20:16",
+        "is_random_draw_period": false,
+        "eid": "202601201903413-1-4JWRKPRW169WAY",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 7,
+        "format_equip_name": "怡寒ovo",
+        "selling_time": "2026-03-10 19:03:20",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "4936895",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 2,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-23 03:19:47",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 7 角色数 19",
+      "nickname": "",
+      "diy_desc": "有15000的紫薯，买家发大财",
+      "basic_attrs": "['稀世时装1', '奇珍时装7']",
+      "desc_sumup": "稀世时装 1 奇珍时装 7 角色数 19",
+      "desc_sumup_new": "稀世时装1 奇珍时装7",
+      "top_icon_names": "宝钻女爵 | “朝圣者” | 黑女巫 | 吉尔达 | 永生花 | 兰闺惊梦",
+      "top_cloth_ids": "8523 | 6836 | 10005 | 6225 | 1443 | 1716",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 4936895,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 2,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [
+          "全女稀世&奇珍时装",
+          "多碎片"
+        ],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/910117f334d7a2105d3f1e7333b96666.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 7 角色数 19",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [
+            "全女稀世&奇珍时装",
+            "多碎片"
+          ],
+          "desc_sumup": "稀世时装 1 奇珍时装 7 角色数 19",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/8112282991d938b721791bdf27456026.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "宝钻女爵"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e48ae18753e90c56d28afb852674a7d1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“朝圣者”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/bb61826df05b83d5426b58d8759eefb1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "黑女巫"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6dfac6610badcde13f359253e6303823.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_mhd_1.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "吉尔达"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/4db729795c6f6b64e699d616e6905fbe.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "永生花"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2ba208d79f15dc3184b1dbfa015c771a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "兰闺惊梦"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "稀世时装1 奇珍时装7",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装7"
+          ],
+          "top_cloth_list": [
+            8523,
+            6836,
+            10005,
+            6225,
+            1443,
+            1716
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 7 角色数 19",
+          "nickname": "雾屿自闭了",
+          "icon": "/game_res/ui/dm65ui/res/image/face/910117f334d7a2105d3f1e7333b96666.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 17450,
+        "equip_onsale_version": 2,
+        "activity_sn": "",
+        "diy_desc": "有15000的紫薯，买家发大财",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-02-03 09:32:17",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202601300903416-1-MAPFWJN7NRQWB5",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-02 10:02",
+        "is_random_draw_period": false,
+        "eid": "202602020903413-1-UUFVH7P1RZKILV",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 0,
+        "format_equip_name": "雾屿自闭了",
+        "selling_time": "2026-02-23 03:19:47",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5043198",
+      "price": 10000.0,
+      "equip_level": 18,
+      "collect_num": 1,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-02-21 23:43:26",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 23",
+      "nickname": "",
+      "diy_desc": "5400紫薯 30珍宝",
+      "basic_attrs": "['奇珍时装9']",
+      "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 23",
+      "desc_sumup_new": "奇珍时装9",
+      "top_icon_names": "蛋小黄的好朋友 | 摩诺 | 女仆装 | 书记官 | 逆刃之鞭 | 纯白之盐",
+      "top_cloth_ids": "320 | 8426 | 303 | 6224 | 7314 | 7834",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "18级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5043198,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 1,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "18级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/3582720ace1fb6c0eaa2e938365d8e99.gif",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 23",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "18级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 9 角色数 23",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/77a9579b964db060856a0de403212f72.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_danzai.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "蛋小黄的好朋友"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/aa5c9e484eb996e199d0603a492d8045.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_nightmares.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "摩诺"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/0d9633d2513265e4209f7c366fdc1e24.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "女仆装"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/15274ccd2c55e8e465be5dfa13f6cdfb.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "书记官"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/27b16a7258eed0372eca27f4eabf864c.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "逆刃之鞭"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/348dd43f1b9bf45749d8592695564a21.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "纯白之盐"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品5",
+          "desc_sumup_new": "奇珍时装9",
+          "basic_attrs": [
+            "奇珍时装9"
+          ],
+          "top_cloth_list": [
+            320,
+            8426,
+            303,
+            6224,
+            7314,
+            7834
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 9 角色数 23",
+          "nickname": "不停呼吸不改名",
+          "icon": "/game_res/ui/dm65ui/res/image/face/3582720ace1fb6c0eaa2e938365d8e99.gif"
+        },
+        "equip_level": 18,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 4471,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "5400紫薯 30珍宝",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-02-22 23:43:26",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202602182303416-1-42VSBRNITW4M1F",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-02-22 00:13",
+        "is_random_draw_period": false,
+        "eid": "202602212303413-1-YQGQSZ2JPNJYXD",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 1,
+        "format_equip_name": "不停呼吸不改名",
+        "selling_time": "2026-02-21 23:43:26",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5127631",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-08 21:07:45",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 19 角色数 18",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装19']",
+      "desc_sumup": "稀世时装 1 奇珍时装 19 角色数 18",
+      "desc_sumup_new": "稀世时装1 奇珍时装19",
+      "top_icon_names": "缚愿 | 桃乐丝 | 炽天使 | 采药人 | 记忆之骑 | 狡",
+      "top_cloth_ids": "10027 | 11109 | 1411 | 1415 | 7928 | 8920",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5127631,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-09 21:07:46",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 19 角色数 18",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 19 角色数 18",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f8c1c42595b49f694586a66d6ed11ff4.png",
+              "out_icon": "",
+              "quality": 5,
+              "widget_name": "",
+              "name": "缚愿"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/25f02abb0932af1c7c2f4b14179c6e5e.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "桃乐丝"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/ba0b10be991e4c82943d25f8ef9ccb63.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "炽天使"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7d9a5164aab2232b5d1da0ecd40f550c.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "采药人"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a38f87a2ba849041d53d49f988d1cf3f.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "记忆之骑"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/ebe5b64014415faca94ce4847c39ba15.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "狡"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品7",
+          "desc_sumup_new": "稀世时装1 奇珍时装19",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装19"
+          ],
+          "top_cloth_list": [
+            10027,
+            11109,
+            1411,
+            1415,
+            7928,
+            8920
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 19 角色数 18",
+          "nickname": "猫咪Purr",
+          "icon": "/game_res/ui/dm65ui/res/image/face/6e282f801710b5404e16308057b3a6e7.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 81529,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/6e282f801710b5404e16308057b3a6e7.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603052103416-1-G4KR3YTAEXPU2N",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-08 21:37",
+        "is_random_draw_period": false,
+        "eid": "202603082103413-1-GEIFSSPBSVK4UG",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 3,
+        "format_equip_name": "猫咪Purr",
+        "selling_time": "2026-03-08 21:07:45",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5127927",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-08 22:02:48",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 11 角色数 17",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装11']",
+      "desc_sumup": "稀世时装 1 奇珍时装 11 角色数 17",
+      "desc_sumup_new": "稀世时装1 奇珍时装11",
+      "top_icon_names": "片刻闲暇 | 万能钥匙 | 纸心 | “向导” | 年岁 | 秘密大厨",
+      "top_cloth_ids": "710 | 3245 | 3445 | 8315 | 11104 | 9327",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5127927,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-09 22:02:48",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 11 角色数 17",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 11 角色数 17",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/640b017378ea91ba15c3b33c05f2ba5a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit.png",
+              "quality": 5,
+              "widget_name": "ico_limit",
+              "name": "片刻闲暇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5bf052336288896307cda8479aff68e5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "万能钥匙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/68c7f0860ff94d1b0ee3615876572e5f.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "纸心"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5823ea5b8d064397548f6d4eb954e9a1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“向导”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5449b71c91d989e267b254dd22df3508.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "年岁"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3c766b2bc1e87a4ddb665f9b081c5c48.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_publicbnf.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "秘密大厨"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品3",
+          "desc_sumup_new": "稀世时装1 奇珍时装11",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装11"
+          ],
+          "top_cloth_list": [
+            710,
+            3245,
+            3445,
+            8315,
+            11104,
+            9327
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 11 角色数 17",
+          "nickname": "曼曼当当",
+          "icon": "/game_res/ui/dm65ui/res/image/face/f_1240/baff9d1138c2d948e4bdfcb6f18b924d.gif"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "expire_remain_seconds": 84831,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/f_1240/baff9d1138c2d948e4bdfcb6f18b924d.gif",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603052203416-1-1NTIFSGNA0LC9Z",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-08 22:32",
+        "is_random_draw_period": false,
+        "eid": "202603082203413-1-SANCOXH9XB8HAT",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 4,
+        "format_equip_name": "曼曼当当",
+        "selling_time": "2026-03-08 22:02:48",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5129539",
+      "price": 10000.0,
+      "equip_level": 16,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 10:54:00",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 10 角色数 12",
+      "nickname": "",
+      "diy_desc": "没什么亮点，洗号自己养",
+      "basic_attrs": "['稀世时装1', '奇珍时装10']",
+      "desc_sumup": "稀世时装 1 奇珍时装 10 角色数 12",
+      "desc_sumup_new": "稀世时装1 奇珍时装10",
+      "top_icon_names": "“发散谱”R | 运筹 | 不羁欢歌 | 文学教授 | 致命温柔 | 冰上舞蹈",
+      "top_cloth_ids": "14405 | 1536 | 14113 | 2128 | 7211 | 7237",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "16级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5129539,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "16级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "icon": "/game_res/ui/dm65ui/res/image/face/182f19a26dbdb2b03d8562c792a7d3dd.png",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 10 角色数 12",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "16级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 10 角色数 12",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/53559345c6ec915b0c921bd1c3a2f7b1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“发散谱”R"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/fcd1cdc88aa7a62fc37e1356cacb98d8.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_path.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "运筹"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/80caf89c5525a18f4d900723541999bb.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_9.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "不羁欢歌"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0cf40e1d93a95d141e83cbe054ab45a.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "文学教授"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7c7ea303e277d5ec8e7af596b92a3800.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "致命温柔"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/6e05d09d1bab097e749af0ce9facf72a.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "冰上舞蹈"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品2",
+          "desc_sumup_new": "稀世时装1 奇珍时装10",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装10"
+          ],
+          "top_cloth_list": [
+            14405,
+            1536,
+            14113,
+            2128,
+            7211,
+            7237
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 10 角色数 12",
+          "nickname": "晹木铃",
+          "icon": "/game_res/ui/dm65ui/res/image/face/182f19a26dbdb2b03d8562c792a7d3dd.png"
+        },
+        "equip_level": 16,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 131104,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "没什么亮点，洗号自己养",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-10 10:54:01",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603061003416-1-8SK5SOCD7YVMG7",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-09 11:24",
+        "is_random_draw_period": false,
+        "eid": "202603091003413-1-8C7ZOEAPL3JEWX",
+        "allow_bargain": true,
+        "is_diy_cover_show": true,
+        "position": 6,
+        "format_equip_name": "晹木铃",
+        "selling_time": "2026-03-09 10:54:00",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5133023",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-09 22:43:53",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 16 角色数 16",
+      "nickname": "",
+      "diy_desc": "全网最专低价双叶号，还带金挂，喜欢的可以来看看，求秒",
+      "basic_attrs": "['稀世时装1', '奇珍时装16']",
+      "desc_sumup": "稀世时装 1 奇珍时装 16 角色数 16",
+      "desc_sumup_new": "稀世时装1 奇珍时装16",
+      "top_icon_names": "片刻闲暇 | 新岛真 | 佐仓双叶 | 文学教授 | 万能钥匙 | 神圣之辉",
+      "top_cloth_ids": "710 | 3222 | 3422 | 2128 | 3245 | 6808",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5133023,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/652244c20f1310e27816e678589aa0bd.gif",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 16 角色数 16",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 16 角色数 16",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/640b017378ea91ba15c3b33c05f2ba5a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit.png",
+              "quality": 5,
+              "widget_name": "ico_limit",
+              "name": "片刻闲暇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f2c708b9cd5d255a98e5de93e2810f6d.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "新岛真"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d355ec9d93c0847620f0af36f3be0a7f.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "佐仓双叶"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f0cf40e1d93a95d141e83cbe054ab45a.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "文学教授"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/5bf052336288896307cda8479aff68e5.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "万能钥匙"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e72b6509fa0cd6d8b5a13bfe5b52d8a2.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "神圣之辉"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品3 随从1",
+          "desc_sumup_new": "稀世时装1 奇珍时装16",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装16"
+          ],
+          "top_cloth_list": [
+            710,
+            3222,
+            3422,
+            2128,
+            3245,
+            6808
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 16 角色数 16",
+          "nickname": "求求让我出双叶",
+          "icon": "/game_res/ui/dm65ui/res/image/face/652244c20f1310e27816e678589aa0bd.gif"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 173696,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "全网最专低价双叶号，还带金挂，喜欢的可以来看看，求秒",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-10 22:43:53",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603062203416-1-TZLCYEWC2FIUYW",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-09 23:13",
+        "is_random_draw_period": false,
+        "eid": "202603092203413-1-L6CPNIWW1TOS9B",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 8,
+        "format_equip_name": "求求让我出双叶",
+        "selling_time": "2026-03-09 22:43:53",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5134899",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 11:33:35",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 19 角色数 20",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装19']",
+      "desc_sumup": "稀世时装 0 奇珍时装 19 角色数 20",
+      "desc_sumup_new": "奇珍时装19",
+      "top_icon_names": "克拉拉 | 桃乐丝 | 采药人 | 兰闺惊梦 | 彼岸 | 笼中之蝶",
+      "top_cloth_ids": "10122 | 11109 | 1415 | 1716 | 6324 | 7203",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5134899,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-11 11:33:35",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 19 角色数 20",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 19 角色数 20",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2c4e41a0c99722fd2b93384680c75f3d.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "克拉拉"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/25f02abb0932af1c7c2f4b14179c6e5e.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "桃乐丝"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7d9a5164aab2232b5d1da0ecd40f550c.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "采药人"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2ba208d79f15dc3184b1dbfa015c771a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "兰闺惊梦"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a3d16b8967d54abea4a6df93f9cc72c9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "彼岸"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/161638167ad00fb43e8c5c4358786188.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "笼中之蝶"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品5",
+          "desc_sumup_new": "奇珍时装19",
+          "basic_attrs": [
+            "奇珍时装19"
+          ],
+          "top_cloth_list": [
+            10122,
+            11109,
+            1415,
+            1716,
+            6324,
+            7203
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 19 角色数 20",
+          "nickname": "许诺明天见",
+          "icon": "/game_res/ui/dm65ui/res/image/face/cf658e1c1cb2d8a1d2c021443bb5eb36.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 219878,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/cf658e1c1cb2d8a1d2c021443bb5eb36.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603071103416-1-HZIDCR1H9EY36F",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-10 12:03",
+        "is_random_draw_period": false,
+        "eid": "202603101103413-1-TNRD5KDQGOAQXO",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 9,
+        "format_equip_name": "许诺明天见",
+        "selling_time": "2026-03-10 11:33:35",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5136048",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 15:45:11",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 14",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装6']",
+      "desc_sumup": "稀世时装 1 奇珍时装 6 角色数 14",
+      "desc_sumup_new": "稀世时装1 奇珍时装6",
+      "top_icon_names": "缚愿 | 笼中之蝶 | 反骨之缚 | 赞因 | 无归的昨日 | “巡于归途”",
+      "top_cloth_ids": "10027 | 7203 | 10608 | 2333 | 11324 | 12422",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5136048,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-11 15:45:12",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 14",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 6 角色数 14",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f8c1c42595b49f694586a66d6ed11ff4.png",
+              "out_icon": "",
+              "quality": 5,
+              "widget_name": "",
+              "name": "缚愿"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/161638167ad00fb43e8c5c4358786188.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "笼中之蝶"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a2dfd47b5236164d543d76ba110388d8.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "反骨之缚"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7ccd42f253a9a22dc497881d3bc4da4b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_fll.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "赞因"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3496f625418112c9ce7374f15dab2e48.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "无归的昨日"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/3dbeb1572a39edfd568bc315fbb9cceb.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_coa_9.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "“巡于归途”"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品3",
+          "desc_sumup_new": "稀世时装1 奇珍时装6",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装6"
+          ],
+          "top_cloth_list": [
+            10027,
+            7203,
+            10608,
+            2333,
+            11324,
+            12422
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 6 角色数 14",
+          "nickname": "名词温柔",
+          "icon": "/game_res/ui/dm65ui/res/image/face_common/e66c0fc4ceb327dbd5f3f762a0c7ad34.png"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "expire_remain_seconds": 234975,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face_common/e66c0fc4ceb327dbd5f3f762a0c7ad34.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603071503416-1-QISNHXJ9SMV45F",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-10 16:15",
+        "is_random_draw_period": false,
+        "eid": "202603101503413-1-RFWRBIYRO43BJU",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 11,
+        "format_equip_name": "名词温柔",
+        "selling_time": "2026-03-10 15:45:11",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5136241",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-10 16:19:01",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 1 奇珍时装 8 角色数 15",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['稀世时装1', '奇珍时装8']",
+      "desc_sumup": "稀世时装 1 奇珍时装 8 角色数 15",
+      "desc_sumup_new": "稀世时装1 奇珍时装8",
+      "top_icon_names": "灵犀妙探 | 硫火 | 阴阳司公 | “朝圣者” | 梅爱丽 | 向深处求告",
+      "top_cloth_ids": "9718 | 6339 | 6621 | 6836 | 3247 | 13516",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5136241,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-11 16:19:01",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 1 奇珍时装 8 角色数 15",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 1 奇珍时装 8 角色数 15",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/a280b17c19938e8486f9699552a131f0.png",
+              "out_icon": "",
+              "quality": 5,
+              "widget_name": "",
+              "name": "灵犀妙探"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/2090ab1e96ee7cf8d926445bd722ec98.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "硫火"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/949f9369c20cb31878a5cd10016cc2d3.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "阴阳司公"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e48ae18753e90c56d28afb852674a7d1.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“朝圣者”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/c355b9b5b0b09dd4d05e7ec413f36db6.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_ib.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "梅爱丽"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/66a90a8ca988cb6f50d392a908f54ad2.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "向深处求告"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品1",
+          "desc_sumup_new": "稀世时装1 奇珍时装8",
+          "basic_attrs": [
+            "稀世时装1",
+            "奇珍时装8"
+          ],
+          "top_cloth_list": [
+            9718,
+            6339,
+            6621,
+            6836,
+            3247,
+            13516
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 1 奇珍时装 8 角色数 15",
+          "nickname": "洛的布丁玩偶塔",
+          "icon": "/game_res/ui/dm65ui/res/image/face/6ba1e28dd4b9739f3476da6b16b2c569.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 237004,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/6ba1e28dd4b9739f3476da6b16b2c569.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603071603416-1-BPHXHKHHY0MQ4L",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-10 16:49",
+        "is_random_draw_period": false,
+        "eid": "202603101603413-1-WCPAN0UUIIVCLZ",
+        "allow_bargain": false,
+        "is_diy_cover_show": true,
+        "position": 12,
+        "format_equip_name": "洛的布丁玩偶塔",
+        "selling_time": "2026-03-10 16:19:01",
+        "game_channel": "oppo"
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5138561",
+      "price": 10000.0,
+      "equip_level": 17,
+      "collect_num": 0,
+      "allow_bargain": false,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-11 00:02:45",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 2 奇珍时装 9 角色数 19",
+      "nickname": "",
+      "diy_desc": "皮肤号监管1阶求生一阶",
+      "basic_attrs": "['稀世时装2', '奇珍时装9']",
+      "desc_sumup": "稀世时装 2 奇珍时装 9 角色数 19",
+      "desc_sumup_new": "稀世时装2 奇珍时装9",
+      "top_icon_names": "片刻闲暇 | 盖提亚之遗 | 蛋小黄的好朋友 | 纯白之盐 | “王子” | 电解",
+      "top_cloth_ids": "710 | 8730 | 320 | 7834 | 9415 | 9708",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "17级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5138561,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "17级",
+        "highlights": [],
+        "kindid": 1,
+        "use_sell_point": false,
+        "kol_share_id": "",
+        "allow_urs_bargain": false,
+        "icon": "/game_res/ui/dm65ui/res/image/face/b7c6ddc23477764b4875fe5369577b1b.gif",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 2 奇珍时装 9 角色数 19",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "17级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 2 奇珍时装 9 角色数 19",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/640b017378ea91ba15c3b33c05f2ba5a.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit.png",
+              "quality": 5,
+              "widget_name": "ico_limit",
+              "name": "片刻闲暇"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/e8bb9c29aecf5ee62be06870a257de1a.png",
+              "out_icon": "",
+              "quality": 5,
+              "widget_name": "",
+              "name": "盖提亚之遗"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/77a9579b964db060856a0de403212f72.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_danzai.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "蛋小黄的好朋友"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/348dd43f1b9bf45749d8592695564a21.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "纯白之盐"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/7c75981c9fe1860959f7ef6852130bcc.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "“王子”"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f47965bc37d9414ef571b466645fb0e6.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "电解"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品7 随从3",
+          "desc_sumup_new": "稀世时装2 奇珍时装9",
+          "basic_attrs": [
+            "稀世时装2",
+            "奇珍时装9"
+          ],
+          "top_cloth_list": [
+            710,
+            8730,
+            320,
+            7834,
+            9415,
+            9708
+          ],
+          "show_box_remind": false,
+          "desc_sumup_short": "稀世时装 2 奇珍时装 9 角色数 19",
+          "nickname": "很菜别赛后111",
+          "icon": "/game_res/ui/dm65ui/res/image/face/b7c6ddc23477764b4875fe5369577b1b.gif"
+        },
+        "equip_level": 17,
+        "platform_desc": "",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "expire_remain_seconds": 264828,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "皮肤号监管1阶求生一阶",
+        "show_new_diy": false,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "fair_show_end_time": "2026-03-12 00:02:45",
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603080003416-1-KGQTNYP44XBTKX",
+        "dynamic_tags": [],
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-11 00:32",
+        "is_random_draw_period": false,
+        "eid": "202603110003413-1-5WHKIET2P9WYPK",
+        "allow_bargain": false,
+        "is_diy_cover_show": false,
+        "position": 13,
+        "format_equip_name": "很菜别赛后111",
+        "selling_time": "2026-03-11 00:02:45",
+        "game_channel": "oppo",
+        "diy_desc_pay_info": {
+          "is_show_agreement": false,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        }
+      }
+    },
+    {
+      "channel": "oppo",
+      "listing_id": "5139466",
+      "price": 10000.0,
+      "equip_level": 15,
+      "collect_num": 0,
+      "allow_bargain": true,
+      "server_name": "全服大区",
+      "area_name": "正式分区",
+      "platform_type": 2,
+      "selling_time": "2026-03-11 09:31:07",
+      "status": 2,
+      "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 16",
+      "nickname": "",
+      "diy_desc": "",
+      "basic_attrs": "['奇珍时装6']",
+      "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 16",
+      "desc_sumup_new": "奇珍时装6",
+      "top_icon_names": "佐仓双叶 | 祖祖 | 桃面书生 | 银骑士 | 肖驰 | 芳泽霞",
+      "top_cloth_ids": "3422 | 8319 | 6625 | 11019 | 11322 | 13507",
+      "raw_json": {
+        "serverid": 1,
+        "is_show_alipay_privilege": false,
+        "subtitle": "15级",
+        "kol_article_id": "",
+        "is_show_expert_desc": -1,
+        "dynamic_tags": [],
+        "storage_type": 4,
+        "tag": "user",
+        "equipid": 5139466,
+        "reco_request_id": "1774189736602kx434",
+        "is_show_special_highlight": false,
+        "collect_num": 0,
+        "pass_fair_show": 1,
+        "fair_show_end_time": "2026-03-12 09:31:07",
+        "server_name": "全服大区",
+        "platform_type": 2,
+        "level_desc": "15级",
+        "highlights": [],
+        "kindid": 1,
+        "kol_share_id": "",
+        "allow_urs_bargain": true,
+        "tag_key": "{\"exposed_scene_id\": \"1774189738470-1d039f8f\", \"is_from_ad_reco\": 0, \"tag\": \"user\"}",
+        "price": 10000,
+        "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 16",
+        "status": 2,
+        "bargain_prepay_info": {
+          "is_avail": true
+        },
+        "equip_type": "1",
+        "area_name": "正式分区",
+        "other_info": {
+          "level_desc": "15级",
+          "highlights": [],
+          "desc_sumup": "稀世时装 0 奇珍时装 6 角色数 16",
+          "top_icon_list": [
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/d355ec9d93c0847620f0af36f3be0a7f.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "佐仓双叶"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/4b9c9e8d79127c3377b997f1d8e514df.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_movie.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "祖祖"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/291f6e58e519a552ea1cd3eab4bef065.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "桃面书生"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f579cbdb6eca4ec5fa69ed2bbde290b9.png",
+              "out_icon": "",
+              "quality": 4,
+              "widget_name": "",
+              "name": "银骑士"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/f9557c0dd134ae8c0b9c51f12603e649.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_zhi.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "肖驰"
+            },
+            {
+              "bg_src": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/image/skin/fdc7342efaf4cefebf81d829967c1f2b.png",
+              "out_icon": "https://cbg-id5.res.netease.com//game_res/ui/dm65ui/res/common/tag_limit_p5.png",
+              "quality": 4,
+              "widget_name": "p_limit_sp",
+              "name": "芳泽霞"
+            }
+          ],
+          "extra_desc_sumup_short": "随身物品3 随从1",
+          "desc_sumup_new": "奇珍时装6",
+          "basic_attrs": [
+            "奇珍时装6"
+          ],
+          "top_cloth_list": [
+            3422,
+            8319,
+            6625,
+            11019,
+            11322,
+            13507
+          ],
+          "show_box_remind": true,
+          "desc_sumup_short": "稀世时装 0 奇珍时装 6 角色数 16",
+          "nickname": "别追包不处",
+          "icon": "/game_res/ui/dm65ui/res/image/face/de67c8a558244ff3312d17010ccc009f.png"
+        },
+        "equip_level": 15,
+        "platform_desc": "",
+        "expire_remain_seconds": 298930,
+        "equip_onsale_version": 1,
+        "activity_sn": "",
+        "diy_desc": "",
+        "icon": "/game_res/ui/dm65ui/res/image/face/de67c8a558244ff3312d17010ccc009f.png",
+        "diy_desc_pay_info": {
+          "is_show_agreement": true,
+          "is_need_pay": false,
+          "diy_desc_fee": 0,
+          "is_pay_service": false,
+          "is_show_pay_agreement": false
+        },
+        "is_onsale_protection_period": false,
+        "game_ordersn": "202603080903416-1-VQVNDZIFCAYHJO",
+        "price_explanation": {
+          "chose_price": 10000,
+          "chose_price_diff": 0,
+          "chose_type": "origin",
+          "choice_list": [
+            {
+              "price": 10000,
+              "type": "origin",
+              "label": "原价"
+            }
+          ]
+        },
+        "rule": "",
+        "onsale_protection_end_time": "2026-03-11 10:01",
+        "is_random_draw_period": false,
+        "eid": "202603110903413-1-XT7O6WPYVQAD4L",
+        "allow_bargain": true,
+        "is_diy_cover_show": false,
+        "position": 14,
+        "format_equip_name": "别追包不处",
+        "selling_time": "2026-03-11 09:31:07",
+        "game_channel": "oppo"
+      }
+    }
+  ],
+  "details": [],
+  "updated_at": "2026-03-22 22:54:20",
+  "skip_ids": [],
+  "retry_counts": {
+    "2321196": 1,
+    "3226266": 1,
+    "3335730": 1,
+    "3521466": 1,
+    "3534838": 1,
+    "4651807": 1,
+    "4820603": 1,
+    "4958307": 1,
+    "4981298": 1
+  },
+  "cursor_by_channel": {
+    "official": 9,
+    "oppo": 0
+  }
+}

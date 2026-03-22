@@ -1,0 +1,6 @@
+2026/03/22-22:41:31.127 8b98 Reusing MANIFEST D:\dwrgjy\playwright_user_data\Default\IndexedDB\https_id5.cbg.163.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/22-22:41:31.128 8b98 Recovering log #6
+2026/03/22-22:41:31.129 8b98 Reusing old log D:\dwrgjy\playwright_user_data\Default\IndexedDB\https_id5.cbg.163.com_0.indexeddb.leveldb/000006.log 
+2026/03/22-22:44:23.505 a930 Level-0 table #11: started
+2026/03/22-22:44:23.514 a930 Level-0 table #11: 1535909 bytes OK
+2026/03/22-22:44:23.515 a930 Delete type=0 #6

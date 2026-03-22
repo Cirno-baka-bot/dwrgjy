@@ -1,0 +1,105 @@
+2026-03-22 22:52:00 | INFO | STATE_FILE = D:\dwrgjy\data\raw_logged\crawl_state.json
+2026-03-22 22:52:00 | INFO | loaded done_ids = 0
+2026-03-22 22:52:00 | INFO | loaded failed_ids = 16
+2026-03-22 22:52:00 | INFO | loaded skip_ids = 0
+2026-03-22 22:52:00 | INFO | loaded listings = 31
+2026-03-22 22:52:00 | INFO | loaded details = 0
+2026-03-22 22:52:00 | INFO | cursor_by_channel = {'official': 7, 'oppo': 0}
+2026-03-22 22:52:09 | INFO | 如果当前还没登录，请在浏览器里手动完成登录。
+2026-03-22 22:52:14 | INFO | [official] refresh listing cache | url=https://id5.cbg.163.com/cgi/mweb/pl?view_loc=equip_list&tfid=f_kingkong&order_by=price%20ASC
+2026-03-22 22:52:16 | DEBUG | [official] listing payload | url=https://id5.cbg.163.com/cgi-bin/recommend.py?client_type=h5&act=recommd_by_role | score=60 | record_count=15
+2026-03-22 22:52:21 | DEBUG | clicked sort selector=text=价格
+2026-03-22 22:52:31 | INFO | [official] list round=1 listings=15 added=15
+2026-03-22 22:52:41 | INFO | [official] list round=2 listings=15 added=0
+2026-03-22 22:52:48 | INFO | [official] list round=3 listings=15 added=0
+2026-03-22 22:52:56 | INFO | [official] list round=4 listings=15 added=0
+2026-03-22 22:53:07 | INFO | [official] list round=5 listings=15 added=0
+2026-03-22 22:53:17 | INFO | [official] list round=6 listings=15 added=0
+2026-03-22 22:53:29 | INFO | [official] list round=7 listings=15 added=0
+2026-03-22 22:53:37 | INFO | [official] list round=8 listings=15 added=0
+2026-03-22 22:53:45 | INFO | [official] list round=9 listings=15 added=0
+2026-03-22 22:53:45 | INFO | [official] stop enumerate: no_new_rounds=8
+2026-03-22 22:53:45 | INFO | [official] listing cache updated | total_cached=31
+2026-03-22 22:53:45 | INFO | [official] total cached listings = 16
+2026-03-22 22:53:45 | INFO | [official] cursor_step | idx=7 | next_cursor=8 | listing_id=4958307 | price=10000.0
+2026-03-22 22:53:45 | INFO | [official] parse_one_detail start | listing_id=4958307
+2026-03-22 22:53:45 | INFO | [official] try detail url | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip/4958307
+2026-03-22 22:53:47 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_login_info?client_type=h5&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:48 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_user_data?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:51 | DEBUG | [official] detail candidate result | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip/4958307 | title=第五人格藏宝阁 | body_head=首页 订单 我的 站内信8 加载失败，刷新页面试试吧 关注微信公众号 手游交易更方便 下载网易藏宝阁APP 获取交易实时动态
+2026-03-22 22:53:51 | WARNING | failure artifacts saved | listing_id=4958307 | tag=open_fail | snapshot=last_page_snapshot_official_4958307_open_fail.txt | responses=last_responses_official_4958307_open_fail.json
+2026-03-22 22:53:51 | INFO | [official] try detail url | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip/1/4958307
+2026-03-22 22:53:51 | ERROR | DetailCapture.handle_response exception: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Traceback (most recent call last):
+  File "d:\dwrgjy\crawl_all_id5_cbg.py", line 585, in handle_response
+    text = await response.text()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\async_api\_generated.py", line 624, in text
+    return mapping.from_maybe_impl(await self._impl_obj.text())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_network.py", line 908, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_network.py", line 901, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+2026-03-22 22:53:52 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_login_info?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:52 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_user_data?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:52 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_equip_desc?serverid=1&ordersn=4958307&h5_device=other&app_client=other | status=0 | status_code=ERR | msg=物品不存在
+2026-03-22 22:53:52 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?client_type=h5 | status=0 | status_code=ERR | msg=物品不存在
+2026-03-22 22:53:55 | DEBUG | [official] detail candidate result | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip/1/4958307 | title=第五人格藏宝阁 | body_head=首页 订单 我的 站内信8 关注微信公众号 手游交易更方便 下载网易藏宝阁APP 获取交易实时动态 物品不存在 知道了
+2026-03-22 22:53:55 | WARNING | failure artifacts saved | listing_id=4958307 | tag=open_fail | snapshot=last_page_snapshot_official_4958307_open_fail.txt | responses=last_responses_official_4958307_open_fail.json
+2026-03-22 22:53:55 | INFO | [official] try detail url | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip_detail/4958307
+2026-03-22 22:53:56 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_login_info?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:56 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_user_data?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:53:59 | DEBUG | [official] detail candidate result | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/mweb/equip_detail/4958307 | title=第五人格藏宝阁 | body_head=首页 订单 我的 站内信8 加载失败，刷新页面试试吧 关注微信公众号 手游交易更方便 下载网易藏宝阁APP 获取交易实时动态
+2026-03-22 22:53:59 | WARNING | failure artifacts saved | listing_id=4958307 | tag=open_fail | snapshot=last_page_snapshot_official_4958307_open_fail.txt | responses=last_responses_official_4958307_open_fail.json
+2026-03-22 22:53:59 | INFO | [official] try detail url | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?equipid=4958307
+2026-03-22 22:53:59 | ERROR | DetailCapture.handle_response exception: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Traceback (most recent call last):
+  File "d:\dwrgjy\crawl_all_id5_cbg.py", line 585, in handle_response
+    text = await response.text()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\async_api\_generated.py", line 624, in text
+    return mapping.from_maybe_impl(await self._impl_obj.text())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_network.py", line 908, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_network.py", line 901, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\10506\.conda\envs\torch312\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+2026-03-22 22:53:59 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?equipid=4958307 | status=0 | status_code=ERR | msg=请选择服务器
+2026-03-22 22:54:01 | DEBUG | [official] detail candidate result | listing_id=4958307 | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?equipid=4958307 | title= | body_head={"msg": "\u8bf7\u9009\u62e9\u670d\u52a1\u5668", "status": 0, "_request_id": "6269bf53-bd19-464b-b794-3ed6e48503b5", "status_code": "ERR"}
+2026-03-22 22:54:01 | WARNING | failure artifacts saved | listing_id=4958307 | tag=open_fail | snapshot=last_page_snapshot_official_4958307_open_fail.txt | responses=last_responses_official_4958307_open_fail.json
+2026-03-22 22:54:01 | WARNING | [official] detail open failed | listing_id=4958307 | err=detail_load_error
+2026-03-22 22:54:01 | WARNING | [official] detail failed | listing_id=4958307 | err_type=unknown_error | retry=1 | cursor_now=8
+2026-03-22 22:54:01 | INFO | [official] back to list after fail | listing_id=4958307
+2026-03-22 22:54:14 | DEBUG | clicked sort selector=text=价格
+2026-03-22 22:54:16 | INFO | [official] cursor_step | idx=8 | next_cursor=9 | listing_id=4981298 | price=10000.0
+2026-03-22 22:54:16 | INFO | [official] parse_one_detail start | listing_id=4981298
+2026-03-22 22:54:16 | INFO | [official] try detail url | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip/4981298
+2026-03-22 22:54:18 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_login_info?client_type=h5&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:54:19 | DEBUG | detail response | url=https://id5.cbg.163.com/cgi/api/get_user_data?client_type=h5&exter=direct&page_session_id=-&traffic_trace=%7B%22field_id%22%3A%22%22%2C%22content_id%22%3A%22%22%7D | status=1 | status_code=OK | msg=
+2026-03-22 22:54:20 | WARNING | [official] open detail exception | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip/4981298 | err=Page.wait_for_timeout: Target page, context or browser has been closed
+2026-03-22 22:54:20 | INFO | [official] try detail url | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip/1/4981298
+2026-03-22 22:54:20 | WARNING | [official] open detail exception | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip/1/4981298 | err=Page.goto: Target page, context or browser has been closed
+2026-03-22 22:54:20 | INFO | [official] try detail url | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip_detail/4981298
+2026-03-22 22:54:20 | WARNING | [official] open detail exception | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/mweb/equip_detail/4981298 | err=Page.goto: Target page, context or browser has been closed
+2026-03-22 22:54:20 | INFO | [official] try detail url | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?equipid=4981298
+2026-03-22 22:54:20 | WARNING | [official] open detail exception | listing_id=4981298 | url=https://id5.cbg.163.com/cgi/api/get_equip_detail?equipid=4981298 | err=Page.goto: Target page, context or browser has been closed
+2026-03-22 22:54:20 | WARNING | [official] detail open failed | listing_id=4981298 | err=open_exception: Page.goto: Target page, context or browser has been closed
+2026-03-22 22:54:20 | WARNING | [official] detail failed | listing_id=4981298 | err_type=unknown_error | retry=1 | cursor_now=9
+2026-03-22 22:54:20 | INFO | [official] back to list after fail | listing_id=4981298
