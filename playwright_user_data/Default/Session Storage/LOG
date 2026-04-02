@@ -1,6 +1,15 @@
-2026/03/22-22:52:01.233 6c58 Reusing MANIFEST D:\dwrgjy\playwright_user_data\Default\Session Storage/MANIFEST-000001
-2026/03/22-22:52:01.235 6c58 Recovering log #11
-2026/03/22-22:52:01.238 6c58 Reusing old log D:\dwrgjy\playwright_user_data\Default\Session Storage/000011.log 
-2026/03/22-22:53:14.360 8f6c Level-0 table #15: started
-2026/03/22-22:53:14.363 8f6c Level-0 table #15: 23094 bytes OK
-2026/03/22-22:53:14.364 8f6c Delete type=0 #11
+2026/03/22-23:09:45.915 85c0 Reusing MANIFEST D:\dwrgjy\playwright_user_data\Default\Session Storage/MANIFEST-000001
+2026/03/22-23:09:45.916 85c0 Recovering log #14
+2026/03/22-23:09:45.920 85c0 Reusing old log D:\dwrgjy\playwright_user_data\Default\Session Storage/000014.log 
+2026/03/22-23:11:17.055 92c4 Level-0 table #18: started
+2026/03/22-23:11:17.070 92c4 Level-0 table #18: 32064 bytes OK
+2026/03/22-23:11:17.074 92c4 Delete type=0 #14
+2026/03/22-23:11:17.076 92c4 Compacting 4@0 + 1@1 files
+2026/03/22-23:11:17.097 92c4 Generated table #19@0: 322 keys, 13064 bytes
+2026/03/22-23:11:17.097 92c4 Compacted 4@0 + 1@1 files => 13064 bytes
+2026/03/22-23:11:17.099 92c4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/22-23:11:17.102 92c4 Delete type=2 #8
+2026/03/22-23:11:17.102 92c4 Delete type=2 #10
+2026/03/22-23:11:17.103 92c4 Delete type=2 #12
+2026/03/22-23:11:17.103 92c4 Delete type=2 #15
+2026/03/22-23:11:17.103 92c4 Delete type=2 #18

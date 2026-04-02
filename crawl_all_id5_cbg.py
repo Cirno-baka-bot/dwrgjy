@@ -14,7 +14,7 @@ from playwright.async_api import async_playwright, BrowserContext, Page, Respons
 
 
 # =========================
-# 路径与配置
+# 配置
 # =========================
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -43,7 +43,15 @@ LISTINGS_FILE = OUT_DIR / "listings_cache.json"
 MAX_ENUM_ROUNDS = 120
 NO_NEW_LIMIT = 8
 SAVE_EVERY = 1
-MAX_RETRIES_PER_ID = 3
+MAX_RETRIES_PER_ID = 2  # 对“非永久错误”最多重试 2 次
+
+# 这些错误第一次遇到就永久跳过
+PERMANENT_ERROR_TYPES = {
+    "item_not_exist",
+    "detail_load_error",
+    "detail_not_found",
+    "server_select_required",
+}
 
 TAB_CANDIDATES = {
     "fashion": ["时装"],
@@ -79,10 +87,6 @@ console_handler.setFormatter(fmt)
 
 logger.addHandler(file_handler)
 logger.addHandler(console_handler)
-
-
-def log_json(obj: Any, path: Path):
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 # =========================
@@ -318,7 +322,7 @@ async def save_failure_artifacts(
         page_text = await safe_page_text_head(page, 12000)
 
     snapshot_path.write_text(page_text, encoding="utf-8")
-    log_json(capture_responses[-20:], responses_path)
+    dump_json(capture_responses[-20:], responses_path)
 
     logger.warning(
         f"failure artifacts saved | listing_id={listing_id} | tag={tag} | "
@@ -360,7 +364,11 @@ class ListingCollector:
             if "json" not in ctype and not any(k in url for k in ["cgi", "api", "py?", "mweb"]):
                 return
 
-            text = await response.text()
+            try:
+                text = await response.text()
+            except Exception:
+                return
+
             if not text:
                 return
 
@@ -476,6 +484,11 @@ async def refresh_listing_cache(page: Page, channel: str, state: Dict[str, Any])
     list_url = OFFICIAL_LIST_URL if channel == "official" else OPPO_LIST_URL
 
     logger.info(f"[{channel}] refresh listing cache | url={list_url}")
+
+    # 关键修复：刷新前丢弃该渠道旧缓存，避免脏 listing 一直回流
+    state["listings"] = [x for x in state.get("listings", []) if x.get("channel") != channel]
+    save_state(state)
+
     await page.goto(list_url, wait_until="networkidle", timeout=30000)
     await page.wait_for_timeout(2500)
     await ensure_price_sort_asc(page)
@@ -505,30 +518,20 @@ async def refresh_listing_cache(page: Page, channel: str, state: Dict[str, Any])
             logger.info(f"[{channel}] stop enumerate: no_new_rounds={no_new_rounds}")
             break
 
-    old_same_channel = {
-        str(x.get("listing_id")): x
-        for x in state.get("listings", [])
-        if x.get("channel") == channel and x.get("listing_id")
-    }
-
-    for lid, row in collector.records_by_id.items():
-        old_same_channel[lid] = row
-
-    other_channel_rows = [x for x in state.get("listings", []) if x.get("channel") != channel]
-    merged_rows = list(old_same_channel.values()) + other_channel_rows
-
+    merged_rows = list(collector.records_by_id.values())
     merged_rows = sorted(
         merged_rows,
         key=lambda x: (
-            x.get("channel", ""),
             float(x.get("price") if x.get("price") not in (None, "") else 1e18),
             str(x.get("listing_id", "")),
         )
     )
 
-    state["listings"] = merged_rows
+    other_channel_rows = [x for x in state.get("listings", []) if x.get("channel") != channel]
+    state["listings"] = merged_rows + other_channel_rows
     save_state(state)
-    logger.info(f"[{channel}] listing cache updated | total_cached={len(merged_rows)}")
+
+    logger.info(f"[{channel}] listing cache updated | this_channel_count={len(merged_rows)}")
 
 
 # =========================
@@ -564,6 +567,7 @@ def page_has_broken_state(text: str) -> bool:
         "网络异常",
         "请稍后重试",
         "刷新页面试试吧",
+        "请选择服务器",
     ]
     return any(k in s for k in bad_keywords)
 
@@ -576,13 +580,18 @@ class DetailCapture:
         try:
             if response.status != 200:
                 return
+
             ctype = (response.headers.get("content-type") or "").lower()
             url = response.url
 
             if "json" not in ctype and not any(k in url.lower() for k in ["cgi", "api", "py?", "mweb"]):
                 return
 
-            text = await response.text()
+            try:
+                text = await response.text()
+            except Exception:
+                return
+
             if not text:
                 return
 
@@ -612,16 +621,24 @@ class DetailCapture:
         return self.responses[-n:]
 
 
-def recent_json_has_err_payload(responses: List[Dict[str, Any]]) -> bool:
+def recent_json_error_type(responses: List[Dict[str, Any]]) -> str:
     for item in responses[-10:]:
         data = item.get("data")
         if isinstance(data, dict):
             status = data.get("status")
             status_code = clean_text(data.get("status_code"))
             msg = clean_text(data.get("msg"))
-            if status == 0 and (status_code == "ERR" or "加载失败" in msg or "商品信息加载失败" in msg):
-                return True
-    return False
+
+            if status == 0:
+                if "物品不存在" in msg:
+                    return "item_not_exist"
+                if "请选择服务器" in msg:
+                    return "server_select_required"
+                if "商品信息加载失败" in msg:
+                    return "detail_load_error"
+                if status_code == "ERR":
+                    return "detail_load_error"
+    return ""
 
 
 async def open_real_detail_page(
@@ -641,15 +658,21 @@ async def open_real_detail_page(
 
             title = await safe_page_title(page)
             body_text = await safe_page_text_head(page, 3000)
+            json_err = recent_json_error_type(capture.responses)
 
             logger.debug(
                 f"[{channel}] detail candidate result | listing_id={listing_id} | url={url} "
-                f"| title={title} | body_head={body_text[:500]}"
+                f"| title={title} | json_err={json_err} | body_head={body_text[:500]}"
             )
 
-            if page_has_broken_state(body_text) or recent_json_has_err_payload(capture.responses):
+            if json_err:
+                last_error = json_err
+                await save_failure_artifacts(page, channel, listing_id, capture.responses, f"open_fail_{json_err}")
+                continue
+
+            if page_has_broken_state(body_text):
                 last_error = "detail_load_error"
-                await save_failure_artifacts(page, channel, listing_id, capture.responses, "open_fail")
+                await save_failure_artifacts(page, channel, listing_id, capture.responses, "open_fail_broken_page")
                 continue
 
             if looks_like_detail_page_text(body_text):
@@ -755,8 +778,15 @@ async def parse_one_detail(context: BrowserContext, channel: str, listing_row: D
 
     try:
         body_text = await safe_page_text_head(page, 4000)
+        json_err = recent_json_error_type(capture.responses)
 
-        if page_has_broken_state(body_text) or recent_json_has_err_payload(capture.responses):
+        if json_err:
+            result["error"] = json_err
+            await save_failure_artifacts(page, channel, listing_id, capture.responses, f"after_open_{json_err}")
+            logger.warning(f"[{channel}] broken after open | listing_id={listing_id} | json_err={json_err}")
+            return result
+
+        if page_has_broken_state(body_text):
             result["error"] = "broken_page_after_open"
             await save_failure_artifacts(page, channel, listing_id, capture.responses, "broken_after_open")
             logger.warning(f"[{channel}] broken after open | listing_id={listing_id}")
@@ -771,7 +801,20 @@ async def parse_one_detail(context: BrowserContext, channel: str, listing_row: D
             await page.wait_for_timeout(random.randint(1000, 1800))
 
             tab_text = await safe_page_text_head(page, 4000)
-            if page_has_broken_state(tab_text) or recent_json_has_err_payload(capture.responses):
+            json_err = recent_json_error_type(capture.responses)
+
+            if json_err:
+                result["tabs"][tab_key] = {
+                    "clicked": clicked,
+                    "dom_cards": [],
+                    "json_payloads": capture.recent(10),
+                    "error": json_err,
+                }
+                await save_failure_artifacts(page, channel, listing_id, capture.responses, f"tab_{tab_key}_{json_err}")
+                logger.warning(f"[{channel}] tab broken | listing_id={listing_id} | tab={tab_key} | json_err={json_err}")
+                continue
+
+            if page_has_broken_state(tab_text):
                 result["tabs"][tab_key] = {
                     "clicked": clicked,
                     "dom_cards": [],
@@ -817,15 +860,19 @@ def classify_detail_error(result: Dict[str, Any]) -> str:
     text = clean_text(result.get("summary", {}).get("page_text_head", ""))
     whole = f"{err} {text}"
 
-    if "商品信息加载失败" in whole:
-        return "detail_load_error"
+    if "server_select_required" in whole or "请选择服务器" in whole:
+        return "server_select_required"
     if "物品不存在" in whole:
         return "item_not_exist"
+    if "商品信息加载失败" in whole:
+        return "detail_load_error"
+    if "detail_load_error" in whole:
+        return "detail_load_error"
     if "加载失败" in whole:
         return "page_load_error"
     if "detail_page_not_found" in whole:
         return "detail_not_found"
-    if "network_error" in whole or "网络异常" in whole:
+    if "网络异常" in whole:
         return "network_error"
     return "unknown_error"
 
@@ -862,7 +909,7 @@ async def run_channel(context: BrowserContext, channel: str, list_url: str, stat
         row = listings[idx]
         listing_id = str(row.get("listing_id", "")).strip()
 
-        # 先推进游标，避免卡死在同一条
+        # 关键修复：先推进游标，绝不在同一条上原地打转
         state["cursor_by_channel"][channel] = idx + 1
         save_state(state)
 
@@ -887,24 +934,27 @@ async def run_channel(context: BrowserContext, channel: str, list_url: str, stat
 
         if detail.get("error"):
             err_type = classify_detail_error(detail)
-            retry_counts[listing_id] = int(retry_counts.get(listing_id, 0)) + 1
             failed_ids.add(listing_id)
 
             logger.warning(
                 f"[{channel}] detail failed | listing_id={listing_id} | err_type={err_type} "
-                f"| retry={retry_counts[listing_id]} | cursor_now={state['cursor_by_channel'][channel]}"
+                f"| cursor_now={state['cursor_by_channel'][channel]}"
             )
 
-            if retry_counts[listing_id] >= MAX_RETRIES_PER_ID:
+            if err_type in PERMANENT_ERROR_TYPES:
                 skip_ids.add(listing_id)
-                logger.warning(f"[{channel}] skip permanently | listing_id={listing_id}")
+                logger.warning(f"[{channel}] permanent skip | listing_id={listing_id} | err_type={err_type}")
+            else:
+                retry_counts[listing_id] = int(retry_counts.get(listing_id, 0)) + 1
+                if retry_counts[listing_id] >= MAX_RETRIES_PER_ID:
+                    skip_ids.add(listing_id)
+                    logger.warning(f"[{channel}] retry overflow skip | listing_id={listing_id}")
 
             state["failed_ids"] = sorted(failed_ids)
             state["skip_ids"] = sorted(skip_ids)
             state["retry_counts"] = retry_counts
             save_state(state)
 
-            # 失败后回到列表页重新校准
             logger.info(f"[{channel}] back to list after fail | listing_id={listing_id}")
             await list_page.goto(list_url, wait_until="networkidle", timeout=30000)
             await list_page.wait_for_timeout(random.randint(1500, 3000))
