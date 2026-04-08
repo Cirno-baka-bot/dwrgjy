@@ -1,0 +1,950 @@
+{
+  "detail": {
+    "history_badge": {},
+    "gold": 225,
+    "chip": 4437,
+    "specific_action_cnt": 119,
+    "hall_score": 40283,
+    "sum_exp_grade": 26,
+    "chase_music_cnt": 2,
+    "logout_time_str": "2026-04-01",
+    "pay_get_ingot": 3710,
+    "poster_cnt": 164,
+    "decoration_lst": [
+      512,
+      515,
+      586,
+      557,
+      568,
+      584,
+      401,
+      161,
+      160,
+      162,
+      163,
+      73,
+      247,
+      575,
+      574,
+      81,
+      589,
+      597,
+      353,
+      566,
+      627,
+      630,
+      604,
+      634,
+      3,
+      9,
+      620,
+      335,
+      99,
+      637,
+      645,
+      644,
+      355,
+      643,
+      646,
+      281,
+      654,
+      658,
+      666,
+      649,
+      656,
+      671,
+      669,
+      694,
+      695,
+      618
+    ],
+    "hall_lst": [],
+    "hero_info": [
+      {
+        "cloth_lst": [
+          3001,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3026
+        ],
+        "has_hero": true,
+        "id": 1
+      },
+      {
+        "cloth_lst": [
+          301,
+          320,
+          321
+        ],
+        "has_hero": true,
+        "id": 3
+      },
+      {
+        "cloth_lst": [
+          1401,
+          1404,
+          1425,
+          1441,
+          1444
+        ],
+        "has_hero": true,
+        "id": 14
+      },
+      {
+        "cloth_lst": [
+          1501,
+          1504,
+          1505,
+          1506,
+          1507,
+          1508,
+          1513,
+          1535
+        ],
+        "has_hero": true,
+        "id": 15
+      },
+      {
+        "cloth_lst": [
+          1601,
+          1604,
+          1605,
+          1607,
+          1623
+        ],
+        "has_hero": true,
+        "id": 16
+      },
+      {
+        "cloth_lst": [
+          1701,
+          1744,
+          1748
+        ],
+        "has_hero": true,
+        "id": 17
+      },
+      {
+        "cloth_lst": [
+          201,
+          205,
+          206,
+          209,
+          231
+        ],
+        "has_hero": true,
+        "id": 2
+      },
+      {
+        "cloth_lst": [
+          3201,
+          3205,
+          3206,
+          3242,
+          3248
+        ],
+        "has_hero": true,
+        "id": 32
+      },
+      {
+        "cloth_lst": [
+          12001,
+          12006
+        ],
+        "has_hero": true,
+        "id": 117
+      },
+      {
+        "cloth_lst": [
+          8501,
+          8508,
+          8532
+        ],
+        "has_hero": true,
+        "id": 85
+      },
+      {
+        "cloth_lst": [
+          5901,
+          5902,
+          5906,
+          5923,
+          5924,
+          5930
+        ],
+        "has_hero": true,
+        "id": 59
+      },
+      {
+        "cloth_lst": [
+          8301,
+          8305,
+          8308
+        ],
+        "has_hero": true,
+        "id": 83
+      },
+      {
+        "cloth_lst": [
+          7901,
+          7906,
+          7915,
+          7931
+        ],
+        "has_hero": true,
+        "id": 79
+      },
+      {
+        "cloth_lst": [
+          2301,
+          2302,
+          2303,
+          2304,
+          2305,
+          2307,
+          2329,
+          2336
+        ],
+        "has_hero": true,
+        "id": 23
+      },
+      {
+        "cloth_lst": [
+          6301,
+          6325,
+          6329
+        ],
+        "has_hero": true,
+        "id": 63
+      },
+      {
+        "cloth_lst": [
+          7401,
+          7408,
+          7417,
+          7427,
+          7432
+        ],
+        "has_hero": true,
+        "id": 74
+      },
+      {
+        "cloth_lst": [
+          11401,
+          11406,
+          11408,
+          11412,
+          11415
+        ],
+        "has_hero": true,
+        "id": 114
+      },
+      {
+        "cloth_lst": [
+          7201,
+          7211,
+          7227
+        ],
+        "has_hero": true,
+        "id": 72
+      },
+      {
+        "cloth_lst": [
+          7301,
+          7310,
+          7314,
+          7322,
+          7323,
+          7326,
+          7328
+        ],
+        "has_hero": true,
+        "id": 73
+      },
+      {
+        "cloth_lst": [
+          8901,
+          8912,
+          8920
+        ],
+        "has_hero": true,
+        "id": 89
+      },
+      {
+        "cloth_lst": [
+          12601,
+          12604,
+          12607,
+          12608,
+          12614
+        ],
+        "has_hero": true,
+        "id": 126
+      },
+      {
+        "cloth_lst": [
+          7801,
+          7831,
+          7832,
+          7834
+        ],
+        "has_hero": true,
+        "id": 78
+      },
+      {
+        "cloth_lst": [
+          13101,
+          13107,
+          13110,
+          13113
+        ],
+        "has_hero": true,
+        "id": 131
+      },
+      {
+        "cloth_lst": [
+          14101,
+          14105,
+          14108,
+          14109
+        ],
+        "has_hero": true,
+        "id": 141
+      },
+      {
+        "cloth_lst": [
+          11501,
+          11505,
+          11507,
+          11512,
+          11514
+        ],
+        "has_hero": true,
+        "id": 115
+      },
+      {
+        "cloth_lst": [
+          101,
+          106,
+          107,
+          108,
+          109,
+          112,
+          117,
+          129,
+          144,
+          146
+        ],
+        "has_hero": true,
+        "id": 30
+      },
+      {
+        "cloth_lst": [
+          11201,
+          11203,
+          11205,
+          11214,
+          11217
+        ],
+        "has_hero": true,
+        "id": 112
+      },
+      {
+        "cloth_lst": [
+          10601,
+          10603,
+          10608,
+          10613,
+          10614,
+          10617
+        ],
+        "has_hero": true,
+        "id": 106
+      },
+      {
+        "cloth_lst": [
+          1901,
+          1902,
+          1904,
+          1906,
+          1922
+        ],
+        "has_hero": true,
+        "id": 19
+      },
+      {
+        "cloth_lst": [
+          11301,
+          11317
+        ],
+        "has_hero": true,
+        "id": 113
+      },
+      {
+        "cloth_lst": [
+          14601,
+          14602
+        ],
+        "has_hero": true,
+        "id": 146
+      },
+      {
+        "cloth_lst": [
+          12101,
+          12113,
+          12118
+        ],
+        "has_hero": true,
+        "id": 121
+      },
+      {
+        "cloth_lst": [
+          11101,
+          11107,
+          11117
+        ],
+        "has_hero": true,
+        "id": 111
+      },
+      {
+        "cloth_lst": [
+          8701,
+          8723,
+          8735
+        ],
+        "has_hero": true,
+        "id": 87
+      },
+      {
+        "cloth_lst": [
+          8801,
+          8812,
+          8816
+        ],
+        "has_hero": true,
+        "id": 88
+      },
+      {
+        "cloth_lst": [
+          13301,
+          13305,
+          13306
+        ],
+        "has_hero": false,
+        "id": 133
+      },
+      {
+        "cloth_lst": [
+          13601,
+          13608
+        ],
+        "has_hero": false,
+        "id": 136
+      },
+      {
+        "cloth_lst": [
+          13501,
+          13512
+        ],
+        "has_hero": false,
+        "id": 135
+      },
+      {
+        "cloth_lst": [
+          13401
+        ],
+        "has_hero": false,
+        "id": 134
+      },
+      {
+        "cloth_lst": [
+          13901,
+          13908
+        ],
+        "has_hero": false,
+        "id": 139
+      },
+      {
+        "cloth_lst": [
+          2501,
+          2505,
+          2506
+        ],
+        "has_hero": false,
+        "id": 25
+      },
+      {
+        "cloth_lst": [
+          2101,
+          2106,
+          2125
+        ],
+        "has_hero": false,
+        "id": 21
+      },
+      {
+        "cloth_lst": [
+          12201,
+          12206,
+          12213,
+          12215,
+          12216
+        ],
+        "has_hero": false,
+        "id": 122
+      },
+      {
+        "cloth_lst": [
+          12301,
+          12308
+        ],
+        "has_hero": false,
+        "id": 123
+      },
+      {
+        "cloth_lst": [
+          12401,
+          12409,
+          12410,
+          12414,
+          12416,
+          12420,
+          12422
+        ],
+        "has_hero": false,
+        "id": 124
+      },
+      {
+        "cloth_lst": [
+          12701,
+          12711,
+          12714,
+          12715,
+          12722
+        ],
+        "has_hero": false,
+        "id": 127
+      },
+      {
+        "cloth_lst": [
+          12901,
+          12908,
+          12910,
+          12911,
+          12914
+        ],
+        "has_hero": false,
+        "id": 129
+      },
+      {
+        "cloth_lst": [
+          11001,
+          11013
+        ],
+        "has_hero": false,
+        "id": 110
+      },
+      {
+        "cloth_lst": [
+          8001
+        ],
+        "has_hero": false,
+        "id": 80
+      },
+      {
+        "cloth_lst": [
+          8101,
+          8107,
+          8111
+        ],
+        "has_hero": false,
+        "id": 81
+      },
+      {
+        "cloth_lst": [
+          8401,
+          8410,
+          8413,
+          8416,
+          8429
+        ],
+        "has_hero": false,
+        "id": 84
+      },
+      {
+        "cloth_lst": [
+          10801
+        ],
+        "has_hero": false,
+        "id": 108
+      },
+      {
+        "cloth_lst": [
+          10901,
+          10912,
+          10914
+        ],
+        "has_hero": false,
+        "id": 109
+      },
+      {
+        "cloth_lst": [
+          10201,
+          10212,
+          10216
+        ],
+        "has_hero": false,
+        "id": 102
+      },
+      {
+        "cloth_lst": [
+          10001,
+          10016,
+          10026,
+          10027
+        ],
+        "has_hero": false,
+        "id": 100
+      },
+      {
+        "cloth_lst": [
+          10101,
+          10124,
+          10126,
+          10129
+        ],
+        "has_hero": false,
+        "id": 101
+      },
+      {
+        "cloth_lst": [
+          10701,
+          10713,
+          10720,
+          10722,
+          10726
+        ],
+        "has_hero": false,
+        "id": 107
+      },
+      {
+        "cloth_lst": [
+          10401,
+          10416,
+          10423
+        ],
+        "has_hero": false,
+        "id": 104
+      },
+      {
+        "cloth_lst": [
+          3601
+        ],
+        "has_hero": false,
+        "id": 36
+      },
+      {
+        "cloth_lst": [
+          3401,
+          3404,
+          3405,
+          3430
+        ],
+        "has_hero": false,
+        "id": 34
+      },
+      {
+        "cloth_lst": [
+          6001,
+          6003,
+          6004,
+          6005,
+          6022
+        ],
+        "has_hero": false,
+        "id": 60
+      },
+      {
+        "cloth_lst": [
+          6201,
+          6203,
+          6204,
+          6226,
+          6227
+        ],
+        "has_hero": false,
+        "id": 62
+      },
+      {
+        "cloth_lst": [
+          6401,
+          6417,
+          6424
+        ],
+        "has_hero": false,
+        "id": 64
+      },
+      {
+        "cloth_lst": [
+          6601,
+          6625
+        ],
+        "has_hero": false,
+        "id": 66
+      },
+      {
+        "cloth_lst": [
+          6801,
+          6814,
+          6822
+        ],
+        "has_hero": false,
+        "id": 68
+      },
+      {
+        "cloth_lst": [
+          10501,
+          10510,
+          10511,
+          10513
+        ],
+        "has_hero": false,
+        "id": 105
+      },
+      {
+        "cloth_lst": [
+          9801,
+          9817
+        ],
+        "has_hero": false,
+        "id": 98
+      },
+      {
+        "cloth_lst": [
+          9101,
+          9106,
+          9111,
+          9131
+        ],
+        "has_hero": false,
+        "id": 91
+      },
+      {
+        "cloth_lst": [
+          9001,
+          9020,
+          9023
+        ],
+        "has_hero": false,
+        "id": 90
+      },
+      {
+        "cloth_lst": [
+          9301
+        ],
+        "has_hero": false,
+        "id": 93
+      },
+      {
+        "cloth_lst": [
+          9501
+        ],
+        "has_hero": false,
+        "id": 95
+      },
+      {
+        "cloth_lst": [
+          9401,
+          9407,
+          9419
+        ],
+        "has_hero": false,
+        "id": 94
+      },
+      {
+        "cloth_lst": [
+          9701
+        ],
+        "has_hero": false,
+        "id": 97
+      },
+      {
+        "cloth_lst": [
+          9601,
+          9622
+        ],
+        "has_hero": false,
+        "id": 96
+      },
+      {
+        "cloth_lst": [
+          11601,
+          11605,
+          11612
+        ],
+        "has_hero": false,
+        "id": 116
+      },
+      {
+        "cloth_lst": [
+          8601,
+          8604,
+          8610,
+          8623
+        ],
+        "has_hero": false,
+        "id": 86
+      },
+      {
+        "cloth_lst": [
+          14001,
+          14006
+        ],
+        "has_hero": false,
+        "id": 140
+      },
+      {
+        "cloth_lst": [
+          14301,
+          14306
+        ],
+        "has_hero": false,
+        "id": 143
+      },
+      {
+        "cloth_lst": [
+          14201,
+          14204,
+          14211
+        ],
+        "has_hero": false,
+        "id": 142
+      },
+      {
+        "cloth_lst": [
+          14401,
+          14407
+        ],
+        "has_hero": false,
+        "id": 144
+      },
+      {
+        "cloth_lst": [
+          14501,
+          14505
+        ],
+        "has_hero": false,
+        "id": 145
+      },
+      {
+        "cloth_lst": [
+          14701,
+          14706
+        ],
+        "has_hero": false,
+        "id": 147
+      },
+      {
+        "cloth_lst": [
+          15001
+        ],
+        "has_hero": false,
+        "id": 150
+      },
+      {
+        "cloth_lst": [
+          15101
+        ],
+        "has_hero": false,
+        "id": 151
+      },
+      {
+        "cloth_lst": [
+          15201
+        ],
+        "has_hero": false,
+        "id": 152
+      }
+    ],
+    "icon": 92,
+    "diamond": 52,
+    "ingot": 0,
+    "furniture_q6": {},
+    "furniture_q4": {
+      "691": 1,
+      "718": 1,
+      "613": 1,
+      "715": 1,
+      "758": 1,
+      "713": 1,
+      "552": 1,
+      "714": 1,
+      "510": 1,
+      "798": 1
+    },
+    "furniture_q5": {},
+    "face_frame_lst": [],
+    "nickname": "砚清之",
+    "sum_exp_score": 36018,
+    "trial_card": {},
+    "civilian_data": {
+      "max_part_lv": 3,
+      "part_star": 1,
+      "lv": 130,
+      "max_part": 1,
+      "part": 3,
+      "part_lv": 3,
+      "exp_score": 25339
+    },
+    "ladder_rank_data": {
+      "part_star": 0,
+      "part": 1,
+      "part_lv": 3
+    },
+    "face_id_lst": [
+      83,
+      59
+    ],
+    "waiting_anim_cnt": 62,
+    "butcher_data": {
+      "max_part_lv": 3,
+      "part_star": 0,
+      "lv": 130,
+      "max_part": 1,
+      "part": 2,
+      "part_lv": 1,
+      "exp_score": 10679
+    },
+    "token": {
+      "5050": 20
+    },
+    "character_value": 100,
+    "t_box": {},
+    "appendage_lst": [
+      1008,
+      1002,
+      3065,
+      3006,
+      1007,
+      3067,
+      3064,
+      3068,
+      3071,
+      3080,
+      3059
+    ],
+    "dice_cnt": 0,
+    "detective_cloth_lst": [
+      710
+    ]
+  },
+  "name": "砚清之",
+  "sn": "202604011203416-1-ZXOSTD0531QBMM",
+  "price": 210.0
+}
